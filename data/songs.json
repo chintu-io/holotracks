@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T18:30:22.894Z",
+  "generatedAt": "2026-11-28T17:50:33.711Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,68 @@
       "stream"
     ]
   },
-  "total": 6495,
-  "sourceTotal": 6746,
+  "total": 6498,
+  "sourceTotal": 6748,
   "sourceTotalByTopic": {
-    "Original_Song": 4069,
-    "Music_Cover": 2677
+    "Original_Song": 4070,
+    "Music_Cover": 2678
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "R20juZiqbEk",
+      "title": "【オリジナル曲】好きにしてやる/虎金妃笑虎",
+      "artist": "Koganei Niko",
+      "artists": [
+        "Koganei Niko"
+      ],
+      "channelName": "Koganei Niko",
+      "channelId": "UCuI_opAVX6qbxZY-a-AxFuQ",
+      "releaseDate": "2026-11-28T12:10:22.000Z",
+      "publishedAt": "2026-11-28T12:10:22.000Z",
+      "viewCount": 33858,
+      "likeCount": 4555,
+      "duration": 180,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-11-28T17:50:52.779Z"
+    },
+    {
+      "id": "hBSwaAGb8kI",
+      "title": "分かっちゃいないね - cover【 #UNIT_B / #清澄ライラ】",
+      "artist": "UNIT B [Pre",
+      "artists": [
+        "UNIT B [Pre"
+      ],
+      "channelName": "UNIT B [Pre-Debut]",
+      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
+      "releaseDate": "2026-11-28T10:00:15.000Z",
+      "publishedAt": "2026-11-28T10:00:15.000Z",
+      "viewCount": 18443,
+      "likeCount": 2913,
+      "duration": 234,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-11-28T17:50:52.779Z"
+    },
+    {
+      "id": "1vstL3ozGfQ",
+      "title": "エルフ coverd by 鷹嶺ルイ【3D LIVE/ホロライブ】",
+      "artist": "Takane Lui",
+      "artists": [
+        "Takane Lui"
+      ],
+      "channelName": "Takane Lui",
+      "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+      "releaseDate": "2026-11-28T10:00:09.000Z",
+      "publishedAt": "2026-11-28T10:00:09.000Z",
+      "viewCount": 35005,
+      "likeCount": 2642,
+      "duration": 263,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-11-28T17:50:52.779Z"
+    },
     {
       "id": "rrKYQl7of7Y",
       "title": "幽かに歌は聴こえていた",
