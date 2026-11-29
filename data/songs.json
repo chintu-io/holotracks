@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:28:48.959Z",
+  "generatedAt": "2026-11-29T12:20:52.077Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,50 @@
       "stream"
     ]
   },
-  "total": 6499,
-  "sourceTotal": 6748,
+  "total": 6501,
+  "sourceTotal": 6750,
   "sourceTotalByTopic": {
     "Original_Song": 4070,
-    "Music_Cover": 2678
+    "Music_Cover": 2680
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "pvI44sX141s",
+      "title": "Catch the Moment - cover【 #UNIT_B / #宵凪ネオン】",
+      "artist": "UNIT B [Pre",
+      "artists": [
+        "UNIT B [Pre"
+      ],
+      "channelName": "UNIT B [Pre-Debut]",
+      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
+      "releaseDate": "2026-11-29T10:31:19.000Z",
+      "publishedAt": "2026-11-29T10:31:19.000Z",
+      "viewCount": 4227,
+      "likeCount": 1735,
+      "duration": 279,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-11-29T12:21:08.007Z"
+    },
+    {
+      "id": "8axAkInLeVU",
+      "title": "Catch the Moment - cover【 #UNIT_B / #宵凪ネオン】",
+      "artist": "UNIT B [Pre",
+      "artists": [
+        "UNIT B [Pre"
+      ],
+      "channelName": "UNIT B [Pre-Debut]",
+      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
+      "releaseDate": "2026-11-29T10:00:24.000Z",
+      "publishedAt": "2026-11-29T10:00:24.000Z",
+      "viewCount": null,
+      "likeCount": null,
+      "duration": 161,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-11-29T12:21:08.007Z"
+    },
     {
       "id": "y6XpwAnyG-A",
       "title": "BUTCHER VANITY - FLAVOR FOLEY /Covered by Banzoin Hakka x If【歌ってみた】",
