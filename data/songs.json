@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T17:50:33.711Z",
+  "generatedAt": "2026-11-29T03:28:48.959Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,7 +14,7 @@
       "stream"
     ]
   },
-  "total": 6498,
+  "total": 6499,
   "sourceTotal": 6748,
   "sourceTotalByTopic": {
     "Original_Song": 4070,
@@ -22,6 +22,24 @@
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "y6XpwAnyG-A",
+      "title": "BUTCHER VANITY - FLAVOR FOLEY /Covered by Banzoin Hakka x If【歌ってみた】",
+      "artist": "Banzoin Hakka",
+      "artists": [
+        "Banzoin Hakka"
+      ],
+      "channelName": "Banzoin Hakka",
+      "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
+      "releaseDate": "2026-11-29T02:00:11.000Z",
+      "publishedAt": "2026-11-29T02:00:11.000Z",
+      "viewCount": 1865,
+      "likeCount": 1207,
+      "duration": 186,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-11-29T03:29:04.231Z"
+    },
     {
       "id": "R20juZiqbEk",
       "title": "【オリジナル曲】好きにしてやる/虎金妃笑虎",
