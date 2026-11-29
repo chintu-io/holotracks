@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T12:20:52.077Z",
+  "generatedAt": "2026-11-29T20:44:15.821Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,68 @@
       "stream"
     ]
   },
-  "total": 6501,
-  "sourceTotal": 6750,
+  "total": 6504,
+  "sourceTotal": 6752,
   "sourceTotalByTopic": {
-    "Original_Song": 4070,
+    "Original_Song": 4072,
     "Music_Cover": 2680
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "mCrVExul35w",
+      "title": "Gratitune",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive ReGLOSS",
+      "channelId": "UC10wVt6hoQiwySRhz7RdOUA",
+      "releaseDate": "2026-11-29T15:00:31.000Z",
+      "publishedAt": "2026-11-29T15:00:31.000Z",
+      "viewCount": 6128,
+      "likeCount": 900,
+      "duration": 177,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-11-29T20:44:34.053Z"
+    },
+    {
+      "id": "2WTp92X4U-Y",
+      "title": "Gratitune (Instrumental)",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive ReGLOSS",
+      "channelId": "UC10wVt6hoQiwySRhz7RdOUA",
+      "releaseDate": "2026-11-29T15:00:14.000Z",
+      "publishedAt": "2026-11-29T15:00:14.000Z",
+      "viewCount": 859,
+      "likeCount": 50,
+      "duration": 177,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-11-29T20:44:34.053Z"
+    },
+    {
+      "id": "A9gZCW5G4ew",
+      "title": "【アニメMV】 My Horizon -TV Size- || HAKOS BAELZ",
+      "artist": "Hakos Baelz",
+      "artists": [
+        "Hakos Baelz"
+      ],
+      "channelName": "Hakos Baelz",
+      "channelId": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+      "releaseDate": "2026-11-29T15:00:07.000Z",
+      "publishedAt": "2026-11-29T15:00:07.000Z",
+      "viewCount": 161718,
+      "likeCount": 15602,
+      "duration": 91,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-11-29T20:44:34.053Z"
+    },
     {
       "id": "pvI44sX141s",
       "title": "Catch the Moment - cover【 #UNIT_B / #宵凪ネオン】",
