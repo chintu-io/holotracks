@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T20:44:15.821Z",
+  "generatedAt": "2026-11-30T11:55:52.126Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,32 @@
       "stream"
     ]
   },
-  "total": 6504,
-  "sourceTotal": 6752,
+  "total": 6505,
+  "sourceTotal": 6753,
   "sourceTotalByTopic": {
-    "Original_Song": 4072,
+    "Original_Song": 4073,
     "Music_Cover": 2680
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "-m7Ae-BjVNU",
+      "title": "[Waltz and Jam] Seven Seasons (feat. Nerissa Ravencroft) | Official MV",
+      "artist": "Nerissa Ravencroft",
+      "artists": [
+        "Nerissa Ravencroft"
+      ],
+      "channelName": "Nerissa Ravencroft",
+      "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
+      "releaseDate": "2026-11-30T01:00:16.000Z",
+      "publishedAt": "2026-11-30T01:00:16.000Z",
+      "viewCount": 1178,
+      "likeCount": 182,
+      "duration": 92,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-11-30T11:56:13.490Z"
+    },
     {
       "id": "mCrVExul35w",
       "title": "Gratitune",
