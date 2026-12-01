@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T11:55:52.126Z",
+  "generatedAt": "2026-12-01T00:33:35.127Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,68 @@
       "stream"
     ]
   },
-  "total": 6505,
-  "sourceTotal": 6753,
+  "total": 6508,
+  "sourceTotal": 6756,
   "sourceTotalByTopic": {
-    "Original_Song": 4073,
+    "Original_Song": 4076,
     "Music_Cover": 2680
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "GswLieVO22Y",
+      "title": "PLAY DICE! || HAKOS BAELZ LIVE 【#RatIdol3D】",
+      "artist": "Hakos Baelz",
+      "artists": [
+        "Hakos Baelz"
+      ],
+      "channelName": "Hakos Baelz",
+      "channelId": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+      "releaseDate": "2026-11-30T15:00:39.000Z",
+      "publishedAt": "2026-11-30T15:00:39.000Z",
+      "viewCount": 58657,
+      "likeCount": 3733,
+      "duration": 226,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-01T00:33:48.857Z"
+    },
+    {
+      "id": "Xi1xEurto1U",
+      "title": "カイセイノウタ (Instrumental)",
+      "artist": "Kazama Iroha",
+      "artists": [
+        "Kazama Iroha"
+      ],
+      "channelName": "Kazama Iroha",
+      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+      "releaseDate": "2026-11-30T15:00:15.000Z",
+      "publishedAt": "2026-11-30T15:00:15.000Z",
+      "viewCount": 718,
+      "likeCount": 53,
+      "duration": 276,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-01T00:33:48.857Z"
+    },
+    {
+      "id": "fjWpdmF5SoE",
+      "title": "カイセイノウタ",
+      "artist": "Kazama Iroha",
+      "artists": [
+        "Kazama Iroha"
+      ],
+      "channelName": "Kazama Iroha",
+      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+      "releaseDate": "2026-11-30T15:00:14.000Z",
+      "publishedAt": "2026-11-30T15:00:14.000Z",
+      "viewCount": 7252,
+      "likeCount": 1051,
+      "duration": 276,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-01T00:33:48.857Z"
+    },
     {
       "id": "-m7Ae-BjVNU",
       "title": "[Waltz and Jam] Seven Seasons (feat. Nerissa Ravencroft) | Official MV",
