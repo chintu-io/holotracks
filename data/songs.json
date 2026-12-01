@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T00:33:35.127Z",
+  "generatedAt": "2026-12-01T16:44:22.876Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,194 @@
       "stream"
     ]
   },
-  "total": 6508,
-  "sourceTotal": 6756,
+  "total": 6518,
+  "sourceTotal": 6766,
   "sourceTotalByTopic": {
-    "Original_Song": 4076,
-    "Music_Cover": 2680
+    "Original_Song": 4085,
+    "Music_Cover": 2681
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "zueUP8ah2Tw",
+      "title": "推したら引けない恋でした",
+      "artist": "Hakui Koyori",
+      "artists": [
+        "Hakui Koyori"
+      ],
+      "channelName": "Hakui Koyori",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "releaseDate": "2026-12-01T15:00:36.000Z",
+      "publishedAt": "2026-12-01T15:00:36.000Z",
+      "viewCount": 45,
+      "likeCount": 23,
+      "duration": 176,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-01T16:44:39.699Z"
+    },
+    {
+      "id": "PjypjBVrRw4",
+      "title": "管制塔より",
+      "artist": "Hakui Koyori",
+      "artists": [
+        "Hakui Koyori"
+      ],
+      "channelName": "Hakui Koyori",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "releaseDate": "2026-12-01T15:00:33.000Z",
+      "publishedAt": "2026-12-01T15:00:33.000Z",
+      "viewCount": 51,
+      "likeCount": 23,
+      "duration": 191,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-01T16:44:39.699Z"
+    },
+    {
+      "id": "SFqsxwgNQ_E",
+      "title": "絶対宣言⭐︎マヨフェスト",
+      "artist": "Hakui Koyori",
+      "artists": [
+        "Hakui Koyori"
+      ],
+      "channelName": "Hakui Koyori",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "releaseDate": "2026-12-01T15:00:32.000Z",
+      "publishedAt": "2026-12-01T15:00:32.000Z",
+      "viewCount": 176,
+      "likeCount": 58,
+      "duration": 214,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-01T16:44:39.699Z"
+    },
+    {
+      "id": "IGXIS3hIebQ",
+      "title": "もふもふは正義",
+      "artist": "Hakui Koyori",
+      "artists": [
+        "Hakui Koyori"
+      ],
+      "channelName": "Hakui Koyori",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "releaseDate": "2026-12-01T15:00:31.000Z",
+      "publishedAt": "2026-12-01T15:00:31.000Z",
+      "viewCount": 152,
+      "likeCount": 59,
+      "duration": 128,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-01T16:44:39.699Z"
+    },
+    {
+      "id": "8Vmo-9tgTCg",
+      "title": "NaN GAME",
+      "artist": "Hakui Koyori",
+      "artists": [
+        "Hakui Koyori"
+      ],
+      "channelName": "Hakui Koyori",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "releaseDate": "2026-12-01T15:00:29.000Z",
+      "publishedAt": "2026-12-01T15:00:29.000Z",
+      "viewCount": 38,
+      "likeCount": 21,
+      "duration": 214,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-01T16:44:39.699Z"
+    },
+    {
+      "id": "vTunVcfDvYw",
+      "title": "LꨄVE Y⌬U IN VIꨄARIUM",
+      "artist": "Hakui Koyori",
+      "artists": [
+        "Hakui Koyori"
+      ],
+      "channelName": "Hakui Koyori",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "releaseDate": "2026-12-01T15:00:24.000Z",
+      "publishedAt": "2026-12-01T15:00:24.000Z",
+      "viewCount": 335,
+      "likeCount": 79,
+      "duration": 216,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-01T16:44:39.699Z"
+    },
+    {
+      "id": "AwgJuUPw8nM",
+      "title": "ピンクになっちゃえ",
+      "artist": "Hakui Koyori",
+      "artists": [
+        "Hakui Koyori"
+      ],
+      "channelName": "Hakui Koyori",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "releaseDate": "2026-12-01T15:00:11.000Z",
+      "publishedAt": "2026-12-01T15:00:11.000Z",
+      "viewCount": 34,
+      "likeCount": 20,
+      "duration": 161,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-01T16:44:39.699Z"
+    },
+    {
+      "id": "Iapcvf2wt3E",
+      "title": "VOICE",
+      "artist": "Hakui Koyori",
+      "artists": [
+        "Hakui Koyori"
+      ],
+      "channelName": "Hakui Koyori",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "releaseDate": "2026-12-01T15:00:09.000Z",
+      "publishedAt": "2026-12-01T15:00:09.000Z",
+      "viewCount": 187,
+      "likeCount": 58,
+      "duration": 229,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-01T16:44:39.699Z"
+    },
+    {
+      "id": "XdoYXQCwirs",
+      "title": "爆ラブ+ケミストリー",
+      "artist": "Hakui Koyori",
+      "artists": [
+        "Hakui Koyori"
+      ],
+      "channelName": "Hakui Koyori",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "releaseDate": "2026-12-01T15:00:02.000Z",
+      "publishedAt": "2026-12-01T15:00:02.000Z",
+      "viewCount": 87,
+      "likeCount": 22,
+      "duration": 172,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-01T16:44:39.699Z"
+    },
+    {
+      "id": "Ha4ArnawPqw",
+      "title": "新世界 / 秘密結社holoX - cover",
+      "artist": "La+ Darknesss",
+      "artists": [
+        "La+ Darknesss"
+      ],
+      "channelName": "La+ Darknesss",
+      "channelId": "UCENwRMx5Yh42zWpzURebzTw",
+      "releaseDate": "2026-12-01T12:15:08.000Z",
+      "publishedAt": "2026-12-01T12:15:08.000Z",
+      "viewCount": 55026,
+      "likeCount": 7301,
+      "duration": 221,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-01T16:44:39.699Z"
+    },
     {
       "id": "GswLieVO22Y",
       "title": "PLAY DICE! || HAKOS BAELZ LIVE 【#RatIdol3D】",
