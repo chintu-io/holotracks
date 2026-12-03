@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:11:29.413Z",
+  "generatedAt": "2026-12-03T16:42:40.390Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,32 @@
       "stream"
     ]
   },
-  "total": 6519,
-  "sourceTotal": 6767,
+  "total": 6520,
+  "sourceTotal": 6768,
   "sourceTotalByTopic": {
     "Original_Song": 4085,
-    "Music_Cover": 2682
+    "Music_Cover": 2683
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "2-X42MjKv5M",
+      "title": "nabi × ninomae ina'nis - summer time (Cover Music Video)",
+      "artist": "Aoi Nabi",
+      "artists": [
+        "Aoi Nabi"
+      ],
+      "channelName": "Aoi Nabi",
+      "channelId": "UCzKkwB84Y0ql0EvyOWRSkEw",
+      "releaseDate": "2026-12-02T15:42:42.000Z",
+      "publishedAt": "2026-12-02T15:42:42.000Z",
+      "viewCount": 5236,
+      "likeCount": 1058,
+      "duration": 245,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-03T16:42:51.865Z"
+    },
     {
       "id": "Daf-qlAcyhU",
       "title": "夢幻 coverd by 虎金妃笑虎&鷹嶺ルイ【3D LIVE/ホロライブ】",
