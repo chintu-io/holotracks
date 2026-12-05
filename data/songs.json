@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:10:23.211Z",
+  "generatedAt": "2026-12-05T09:16:40.396Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,32 @@
       "stream"
     ]
   },
-  "total": 6521,
-  "sourceTotal": 6771,
+  "total": 6522,
+  "sourceTotal": 6773,
   "sourceTotalByTopic": {
-    "Original_Song": 4087,
-    "Music_Cover": 2684
+    "Original_Song": 4088,
+    "Music_Cover": 2685
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "uEn9JJJiC4c",
+      "title": "抗う君への鎮魂歌 / 鷹嶺ルイ(official)",
+      "artist": "Takane Lui",
+      "artists": [
+        "Takane Lui"
+      ],
+      "channelName": "Takane Lui",
+      "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+      "releaseDate": "2026-12-05T09:00:10.000Z",
+      "publishedAt": "2026-12-05T09:00:10.000Z",
+      "viewCount": 3336,
+      "likeCount": 1193,
+      "duration": 202,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-05T09:16:54.005Z"
+    },
     {
       "id": "Gz7PCIqWLVk",
       "title": "【ホロドリ】『Holiday Dream』さくらみこ/姫森ルーナ/Ninomae Ina'nis/Shiori Novella (Full ver.)",
