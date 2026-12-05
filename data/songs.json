@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T09:16:40.396Z",
+  "generatedAt": "2026-12-05T18:13:14.677Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,124 @@
       "stream"
     ]
   },
-  "total": 6522,
-  "sourceTotal": 6773,
+  "total": 6528,
+  "sourceTotal": 6777,
   "sourceTotalByTopic": {
-    "Original_Song": 4088,
+    "Original_Song": 4092,
     "Music_Cover": 2685
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "O-J2uPtwIEc",
+      "title": "exordium. (Instrumental)",
+      "artist": "Anya Melfissa",
+      "artists": [
+        "Anya Melfissa"
+      ],
+      "channelName": "Anya Melfissa",
+      "channelId": "UC727SQYUvx5pDDGQpTICNWg",
+      "releaseDate": "2026-12-05T15:00:38.000Z",
+      "publishedAt": "2026-12-05T15:00:38.000Z",
+      "viewCount": 29,
+      "likeCount": 6,
+      "duration": 213,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-05T18:13:34.279Z"
+    },
+    {
+      "id": "4wS3WJCDolg",
+      "title": "exordium.",
+      "artist": "Anya Melfissa",
+      "artists": [
+        "Anya Melfissa"
+      ],
+      "channelName": "Anya Melfissa",
+      "channelId": "UC727SQYUvx5pDDGQpTICNWg",
+      "releaseDate": "2026-12-05T15:00:06.000Z",
+      "publishedAt": "2026-12-05T15:00:06.000Z",
+      "viewCount": 121,
+      "likeCount": 36,
+      "duration": 213,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-05T18:13:34.279Z"
+    },
+    {
+      "id": "9DeHEdGWfAM",
+      "title": "【Original Song MV】exordium.【Anya Melfissa】",
+      "artist": "Anya Melfissa",
+      "artists": [
+        "Anya Melfissa"
+      ],
+      "channelName": "Anya Melfissa",
+      "channelId": "UC727SQYUvx5pDDGQpTICNWg",
+      "releaseDate": "2026-12-05T13:30:08.000Z",
+      "publishedAt": "2026-12-05T13:30:08.000Z",
+      "viewCount": 31356,
+      "likeCount": 5569,
+      "duration": 211,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-05T18:13:34.279Z"
+    },
+    {
+      "id": "rdGK1zm-PFk",
+      "title": "【ホロドリ】『Holy Hurry Merry Go Round!!』雪花ラミィ/博衣こより (Official Music Video)",
+      "artist": "Hakui Koyori",
+      "artists": [
+        "Hakui Koyori",
+        "Yukihana Lamy"
+      ],
+      "channelName": "hololive Dreams",
+      "channelId": "UCawGfU44CZxd2ZVf_VGijbA",
+      "releaseDate": "2026-12-05T11:00:38.000Z",
+      "publishedAt": "2026-12-05T11:00:38.000Z",
+      "viewCount": 51739,
+      "likeCount": 4112,
+      "duration": 109,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-05T18:13:34.279Z"
+    },
+    {
+      "id": "d0w4P8tfC1U",
+      "title": "Magic of Love/白上フブキ.儒烏風亭らでん.綺々羅々ヴィヴィ(cover)",
+      "artist": "Kikirara Vivi",
+      "artists": [
+        "Kikirara Vivi",
+        "Shirakami Fubuki"
+      ],
+      "channelName": "Shirakami Fubuki",
+      "channelId": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+      "releaseDate": "2026-12-05T10:00:11.000Z",
+      "publishedAt": "2026-12-05T10:00:11.000Z",
+      "viewCount": 90678,
+      "likeCount": 7087,
+      "duration": 219,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-05T18:13:34.279Z"
+    },
+    {
+      "id": "mU4PQPGLifU",
+      "title": "JANE DOE  covered by  Robocosan , Astelleda",
+      "artist": "Robocosan",
+      "artists": [
+        "Robocosan"
+      ],
+      "channelName": "Robocosan",
+      "channelId": "UCDqI2jOz0weumE8s7paEk6g",
+      "releaseDate": "2026-12-05T10:00:09.000Z",
+      "publishedAt": "2026-12-05T10:00:09.000Z",
+      "viewCount": 46900,
+      "likeCount": 5148,
+      "duration": 237,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-05T18:13:34.279Z"
+    },
     {
       "id": "uEn9JJJiC4c",
       "title": "抗う君への鎮魂歌 / 鷹嶺ルイ(official)",
