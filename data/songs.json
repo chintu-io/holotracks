@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T18:13:14.677Z",
+  "generatedAt": "2026-12-06T16:38:12.558Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,32 @@
       "stream"
     ]
   },
-  "total": 6528,
-  "sourceTotal": 6777,
+  "total": 6529,
+  "sourceTotal": 6778,
   "sourceTotalByTopic": {
     "Original_Song": 4092,
-    "Music_Cover": 2685
+    "Music_Cover": 2686
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "tfTxDIGbiDc",
+      "title": "【歌ってみた】虎視眈々/Covered by癒月ちょこ&龍ヶ崎リン【ホロライブ/ななしいんく】",
+      "artist": "Yuzuki Choco",
+      "artists": [
+        "Yuzuki Choco"
+      ],
+      "channelName": "Yuzuki Choco",
+      "channelId": "UC1suqwovbL1kzsoaZgFZLKg",
+      "releaseDate": "2026-12-06T13:00:09.000Z",
+      "publishedAt": "2026-12-06T13:00:09.000Z",
+      "viewCount": 18019,
+      "likeCount": 2583,
+      "duration": 235,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-06T16:38:30.372Z"
+    },
     {
       "id": "O-J2uPtwIEc",
       "title": "exordium. (Instrumental)",
