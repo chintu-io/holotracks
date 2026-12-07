@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T16:38:12.558Z",
+  "generatedAt": "2026-12-07T14:36:42.556Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,32 @@
       "stream"
     ]
   },
-  "total": 6529,
-  "sourceTotal": 6778,
+  "total": 6530,
+  "sourceTotal": 6779,
   "sourceTotalByTopic": {
-    "Original_Song": 4092,
+    "Original_Song": 4093,
     "Music_Cover": 2686
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "tCV4RsWxYMU",
+      "title": "光の礫  /  大神ミオ. official MV",
+      "artist": "Ookami Mio",
+      "artists": [
+        "Ookami Mio"
+      ],
+      "channelName": "Ookami Mio",
+      "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
+      "releaseDate": "2026-12-07T12:05:10.000Z",
+      "publishedAt": "2026-12-07T12:05:10.000Z",
+      "viewCount": 64540,
+      "likeCount": 11541,
+      "duration": 254,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-07T14:37:04.498Z"
+    },
     {
       "id": "tfTxDIGbiDc",
       "title": "【歌ってみた】虎視眈々/Covered by癒月ちょこ&龍ヶ崎リン【ホロライブ/ななしいんく】",
