@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T03:51:12.685Z",
+  "generatedAt": "2026-12-08T14:57:36.445Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,32 @@
       "stream"
     ]
   },
-  "total": 6532,
-  "sourceTotal": 6781,
+  "total": 6533,
+  "sourceTotal": 6782,
   "sourceTotalByTopic": {
-    "Original_Song": 4095,
+    "Original_Song": 4096,
     "Music_Cover": 2686
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "Mtt6oCTGIuE",
+      "title": "Because I Am...",
+      "artist": "Hoshimachi Suisei",
+      "artists": [
+        "Hoshimachi Suisei"
+      ],
+      "channelName": "Hoshimachi Suisei",
+      "channelId": "UC5CwaMl1eIgY8h02uZw7u8A",
+      "releaseDate": "2026-12-08T10:03:37.000Z",
+      "publishedAt": "2026-12-08T10:03:37.000Z",
+      "viewCount": 31,
+      "likeCount": 8,
+      "duration": 238,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-08T14:57:54.234Z"
+    },
     {
       "id": "i25s8W-Pgsw",
       "title": "光の礫",
