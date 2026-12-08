@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:36:42.556Z",
+  "generatedAt": "2026-12-08T03:51:12.685Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,50 @@
       "stream"
     ]
   },
-  "total": 6530,
-  "sourceTotal": 6779,
+  "total": 6532,
+  "sourceTotal": 6781,
   "sourceTotalByTopic": {
-    "Original_Song": 4093,
+    "Original_Song": 4095,
     "Music_Cover": 2686
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "i25s8W-Pgsw",
+      "title": "光の礫",
+      "artist": "Ookami Mio",
+      "artists": [
+        "Ookami Mio"
+      ],
+      "channelName": "Ookami Mio",
+      "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
+      "releaseDate": "2026-12-07T15:00:08.000Z",
+      "publishedAt": "2026-12-07T15:00:08.000Z",
+      "viewCount": 6858,
+      "likeCount": 397,
+      "duration": 254,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-08T03:51:27.493Z"
+    },
+    {
+      "id": "xRNLxHuhQLo",
+      "title": "光の礫 (Instrumental)",
+      "artist": "Ookami Mio",
+      "artists": [
+        "Ookami Mio"
+      ],
+      "channelName": "Ookami Mio",
+      "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
+      "releaseDate": "2026-12-07T15:00:00.000Z",
+      "publishedAt": "2026-12-07T15:00:00.000Z",
+      "viewCount": 762,
+      "likeCount": 20,
+      "duration": 254,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-08T03:51:27.493Z"
+    },
     {
       "id": "tCV4RsWxYMU",
       "title": "光の礫  /  大神ミオ. official MV",
