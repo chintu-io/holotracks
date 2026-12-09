@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T14:57:36.445Z",
+  "generatedAt": "2026-12-09T12:58:30.950Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,32 @@
       "stream"
     ]
   },
-  "total": 6533,
-  "sourceTotal": 6782,
+  "total": 6534,
+  "sourceTotal": 6784,
   "sourceTotalByTopic": {
-    "Original_Song": 4096,
+    "Original_Song": 4098,
     "Music_Cover": 2686
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "vPuFd6XJcM4",
+      "title": "だって僕は / 星街すいせい(official)",
+      "artist": "Hoshimachi Suisei",
+      "artists": [
+        "Hoshimachi Suisei"
+      ],
+      "channelName": "Hoshimachi Suisei",
+      "channelId": "UC5CwaMl1eIgY8h02uZw7u8A",
+      "releaseDate": "2026-12-09T12:00:07.000Z",
+      "publishedAt": "2026-12-09T12:00:07.000Z",
+      "viewCount": 29670,
+      "likeCount": 17004,
+      "duration": 241,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-09T12:58:41.835Z"
+    },
     {
       "id": "Mtt6oCTGIuE",
       "title": "Because I Am...",
