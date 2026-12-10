@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T12:58:30.950Z",
+  "generatedAt": "2026-12-10T03:54:09.650Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,158 @@
       "stream"
     ]
   },
-  "total": 6534,
-  "sourceTotal": 6784,
+  "total": 6542,
+  "sourceTotal": 6793,
   "sourceTotalByTopic": {
-    "Original_Song": 4098,
-    "Music_Cover": 2686
+    "Original_Song": 4106,
+    "Music_Cover": 2687
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "h_InX5Ipp0Q",
+      "title": "RE:iGN (Instrumental)",
+      "artist": "AZKi",
+      "artists": [
+        "AZKi"
+      ],
+      "channelName": "AZKi",
+      "channelId": "UC0TXe_LYZ4scaW2XMyi5_kw",
+      "releaseDate": "2026-12-09T15:00:31.000Z",
+      "publishedAt": "2026-12-09T15:00:31.000Z",
+      "viewCount": 1721,
+      "likeCount": 100,
+      "duration": 192,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-10T03:54:27.523Z"
+    },
+    {
+      "id": "z9mvEimUiKg",
+      "title": "RE:iGN",
+      "artist": "AZKi",
+      "artists": [
+        "AZKi"
+      ],
+      "channelName": "AZKi",
+      "channelId": "UC0TXe_LYZ4scaW2XMyi5_kw",
+      "releaseDate": "2026-12-09T15:00:30.000Z",
+      "publishedAt": "2026-12-09T15:00:30.000Z",
+      "viewCount": 20283,
+      "likeCount": 1871,
+      "duration": 192,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-10T03:54:27.523Z"
+    },
+    {
+      "id": "YSwo81slX7k",
+      "title": "Full Bloom",
+      "artist": "Hakos Baelz",
+      "artists": [
+        "Hakos Baelz"
+      ],
+      "channelName": "Hakos Baelz",
+      "channelId": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+      "releaseDate": "2026-12-09T15:00:29.000Z",
+      "publishedAt": "2026-12-09T15:00:29.000Z",
+      "viewCount": 17418,
+      "likeCount": 1704,
+      "duration": 254,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-10T03:54:27.523Z"
+    },
+    {
+      "id": "CSOXlJ_7vsM",
+      "title": "キツネノウタゲ",
+      "artist": "Shirakami Fubuki",
+      "artists": [
+        "Shirakami Fubuki"
+      ],
+      "channelName": "Shirakami Fubuki",
+      "channelId": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+      "releaseDate": "2026-12-09T15:00:19.000Z",
+      "publishedAt": "2026-12-09T15:00:19.000Z",
+      "viewCount": 7043,
+      "likeCount": 665,
+      "duration": 175,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-10T03:54:27.523Z"
+    },
+    {
+      "id": "8DxYnp0uEVI",
+      "title": "PeCHA KuCHA (Instrumental)",
+      "artist": "Kobo Kanaeru",
+      "artists": [
+        "Kobo Kanaeru"
+      ],
+      "channelName": "Kobo Kanaeru",
+      "channelId": "UCjLEmnpCNeisMxy134KPwWw",
+      "releaseDate": "2026-12-09T15:00:17.000Z",
+      "publishedAt": "2026-12-09T15:00:17.000Z",
+      "viewCount": 502,
+      "likeCount": 17,
+      "duration": 187,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-10T03:54:27.523Z"
+    },
+    {
+      "id": "Q9R38sIDgqo",
+      "title": "PeCHA KuCHA",
+      "artist": "Kobo Kanaeru",
+      "artists": [
+        "Kobo Kanaeru"
+      ],
+      "channelName": "Kobo Kanaeru",
+      "channelId": "UCjLEmnpCNeisMxy134KPwWw",
+      "releaseDate": "2026-12-09T15:00:10.000Z",
+      "publishedAt": "2026-12-09T15:00:10.000Z",
+      "viewCount": 5245,
+      "likeCount": 599,
+      "duration": 187,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-10T03:54:27.523Z"
+    },
+    {
+      "id": "Pfl3xcPFLtM",
+      "title": "Full Bloom (Instrumental)",
+      "artist": "Hakos Baelz",
+      "artists": [
+        "Hakos Baelz"
+      ],
+      "channelName": "Hakos Baelz",
+      "channelId": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+      "releaseDate": "2026-12-09T15:00:09.000Z",
+      "publishedAt": "2026-12-09T15:00:09.000Z",
+      "viewCount": 423,
+      "likeCount": 22,
+      "duration": 254,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-10T03:54:27.523Z"
+    },
+    {
+      "id": "-7LamdQEv3o",
+      "title": "キツネノウタゲ (Instrumental)",
+      "artist": "Shirakami Fubuki",
+      "artists": [
+        "Shirakami Fubuki"
+      ],
+      "channelName": "Shirakami Fubuki",
+      "channelId": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+      "releaseDate": "2026-12-09T15:00:09.000Z",
+      "publishedAt": "2026-12-09T15:00:09.000Z",
+      "viewCount": 510,
+      "likeCount": 24,
+      "duration": 175,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-10T03:54:27.523Z"
+    },
     {
       "id": "vPuFd6XJcM4",
       "title": "だって僕は / 星街すいせい(official)",
