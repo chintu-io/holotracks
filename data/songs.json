@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T03:54:09.650Z",
+  "generatedAt": "2026-12-10T18:59:21.261Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,104 @@
       "stream"
     ]
   },
-  "total": 6542,
-  "sourceTotal": 6793,
+  "total": 6547,
+  "sourceTotal": 6798,
   "sourceTotalByTopic": {
-    "Original_Song": 4106,
-    "Music_Cover": 2687
+    "Original_Song": 4108,
+    "Music_Cover": 2690
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "u5Ubz0kCgAs",
+      "title": "ただいま おかえり 帰れる場所",
+      "artist": "Usada Pekora",
+      "artists": [
+        "Usada Pekora"
+      ],
+      "channelName": "Usada Pekora",
+      "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
+      "releaseDate": "2026-12-10T15:01:34.000Z",
+      "publishedAt": "2026-12-10T15:01:34.000Z",
+      "viewCount": 469,
+      "likeCount": 69,
+      "duration": 213,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-10T18:59:39.440Z"
+    },
+    {
+      "id": "LC7IjDGf9ic",
+      "title": "Tadaima Okaeri Kaereru Basho",
+      "artist": "Usada Pekora",
+      "artists": [
+        "Usada Pekora"
+      ],
+      "channelName": "Usada Pekora",
+      "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
+      "releaseDate": "2026-12-10T10:01:24.000Z",
+      "publishedAt": "2026-12-10T10:01:24.000Z",
+      "viewCount": 56,
+      "likeCount": 14,
+      "duration": 213,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-10T18:59:39.440Z"
+    },
+    {
+      "id": "hCJkkiGfHpk",
+      "title": "【〈物語〉シリーズコラボ】staple stable / 鷹嶺ルイ(cover)【歌ってみた】",
+      "artist": "Takane Lui",
+      "artists": [
+        "Takane Lui"
+      ],
+      "channelName": "Takane Lui",
+      "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+      "releaseDate": "2026-12-10T09:00:10.000Z",
+      "publishedAt": "2026-12-10T09:00:10.000Z",
+      "viewCount": 51790,
+      "likeCount": 3825,
+      "duration": 271,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-10T18:59:39.440Z"
+    },
+    {
+      "id": "3GOncdL3DiA",
+      "title": "Butter-Fly / 姫森ルーナ (cover)【姫森ルーナ/ホロライブ】",
+      "artist": "Himemori Luna",
+      "artists": [
+        "Himemori Luna"
+      ],
+      "channelName": "Himemori Luna",
+      "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
+      "releaseDate": "2026-12-10T09:00:08.000Z",
+      "publishedAt": "2026-12-10T09:00:08.000Z",
+      "viewCount": 48056,
+      "likeCount": 3992,
+      "duration": 259,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-10T18:59:39.440Z"
+    },
+    {
+      "id": "sKj8QpaOuEw",
+      "title": "Particle / 獅白ぼたん【original】",
+      "artist": "Shishiro Botan",
+      "artists": [
+        "Shishiro Botan"
+      ],
+      "channelName": "Shishiro Botan",
+      "channelId": "UCUKD-uaobj9jiqB-VXt71mA",
+      "releaseDate": "2026-12-10T09:00:08.000Z",
+      "publishedAt": "2026-12-10T09:00:08.000Z",
+      "viewCount": 55880,
+      "likeCount": 6102,
+      "duration": 198,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-10T18:59:39.440Z"
+    },
     {
       "id": "h_InX5Ipp0Q",
       "title": "RE:iGN (Instrumental)",
