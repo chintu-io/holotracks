@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T02:55:57.836Z",
+  "generatedAt": "2026-12-12T17:29:42.623Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,104 @@
       "stream"
     ]
   },
-  "total": 6554,
-  "sourceTotal": 6806,
+  "total": 6559,
+  "sourceTotal": 6811,
   "sourceTotalByTopic": {
-    "Original_Song": 4113,
-    "Music_Cover": 2693
+    "Original_Song": 4116,
+    "Music_Cover": 2695
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "KMtCoyrsyAE",
+      "title": "Rainmaker",
+      "artist": "Kobo Kanaeru",
+      "artists": [
+        "Kobo Kanaeru"
+      ],
+      "channelName": "Kobo Kanaeru",
+      "channelId": "UCjLEmnpCNeisMxy134KPwWw",
+      "releaseDate": "2026-12-12T15:00:23.000Z",
+      "publishedAt": "2026-12-12T15:00:23.000Z",
+      "viewCount": 2161,
+      "likeCount": 552,
+      "duration": 213,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-12T17:29:58.829Z"
+    },
+    {
+      "id": "h7d73GbZ8VI",
+      "title": "Rainmaker (Instrumental)",
+      "artist": "Kobo Kanaeru",
+      "artists": [
+        "Kobo Kanaeru"
+      ],
+      "channelName": "Kobo Kanaeru",
+      "channelId": "UCjLEmnpCNeisMxy134KPwWw",
+      "releaseDate": "2026-12-12T15:00:10.000Z",
+      "publishedAt": "2026-12-12T15:00:10.000Z",
+      "viewCount": 630,
+      "likeCount": 16,
+      "duration": 213,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-12T17:29:58.829Z"
+    },
+    {
+      "id": "XG_JY0LNpiI",
+      "title": "StaRt / どらごん・ぽめらにあん(cover)",
+      "artist": "Amakami Konomi🐺🍫",
+      "artists": [
+        "Amakami Konomi🐺🍫"
+      ],
+      "channelName": "Amakami Konomi🐺🍫",
+      "channelId": "UCbntVBSebvO5zT3cQYIxbWQ",
+      "releaseDate": "2026-12-12T11:00:11.000Z",
+      "publishedAt": "2026-12-12T11:00:11.000Z",
+      "viewCount": 24451,
+      "likeCount": 2370,
+      "duration": 225,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-12T17:29:58.829Z"
+    },
+    {
+      "id": "nUZnaaIyZHI",
+      "title": "【Original】かつおぱーてぃ/轟はじめ",
+      "artist": "Todoroki Hajime",
+      "artists": [
+        "Todoroki Hajime"
+      ],
+      "channelName": "Todoroki Hajime",
+      "channelId": "UC1iA6_NT4mtAcIII6ygrvCw",
+      "releaseDate": "2026-12-12T09:00:07.000Z",
+      "publishedAt": "2026-12-12T09:00:07.000Z",
+      "viewCount": 180528,
+      "likeCount": 12998,
+      "duration": 162,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-12T17:29:58.829Z"
+    },
+    {
+      "id": "vkTPo4gYHqc",
+      "title": "【〈物語〉シリーズコラボ】恋愛サーキュレーション / 風真いろは(cover)【歌ってみた】",
+      "artist": "Kazama Iroha",
+      "artists": [
+        "Kazama Iroha"
+      ],
+      "channelName": "Kazama Iroha",
+      "channelId": "UC_vMYWcDjmfdpH6r4TTn1MQ",
+      "releaseDate": "2026-12-12T08:00:11.000Z",
+      "publishedAt": "2026-12-12T08:00:11.000Z",
+      "viewCount": 113833,
+      "likeCount": 11930,
+      "duration": 254,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-12T17:29:58.829Z"
+    },
     {
       "id": "EKg-x4KAK5E",
       "title": "【COVER】Over and Out - Twelve Foot Ninja | Apricot x @GavisBettel",
