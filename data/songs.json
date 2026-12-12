@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T09:34:39.289Z",
+  "generatedAt": "2026-12-12T02:55:57.836Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,122 @@
       "stream"
     ]
   },
-  "total": 6548,
-  "sourceTotal": 6799,
+  "total": 6554,
+  "sourceTotal": 6806,
   "sourceTotalByTopic": {
-    "Original_Song": 4108,
-    "Music_Cover": 2691
+    "Original_Song": 4113,
+    "Music_Cover": 2693
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "EKg-x4KAK5E",
+      "title": "【COVER】Over and Out - Twelve Foot Ninja | Apricot x @GavisBettel",
+      "artist": "Froot",
+      "artists": [
+        "Froot"
+      ],
+      "channelName": "Froot",
+      "channelId": "UCtNeQ8cUwvAAhBbVbwfGWpg",
+      "releaseDate": "2026-12-11T20:00:09.000Z",
+      "publishedAt": "2026-12-11T20:00:09.000Z",
+      "viewCount": 12215,
+      "likeCount": 1711,
+      "duration": 203,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-12T02:56:14.510Z"
+    },
+    {
+      "id": "BDBjwsv1ZgY",
+      "title": "Fear and Hope (Instrumental)",
+      "artist": "Nerissa Ravencroft",
+      "artists": [
+        "Nerissa Ravencroft"
+      ],
+      "channelName": "Nerissa Ravencroft",
+      "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
+      "releaseDate": "2026-12-11T15:00:16.000Z",
+      "publishedAt": "2026-12-11T15:00:16.000Z",
+      "viewCount": 333,
+      "likeCount": 22,
+      "duration": 254,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-12T02:56:14.510Z"
+    },
+    {
+      "id": "l-FDLzCE0Jw",
+      "title": "Fear and Hope",
+      "artist": "Nerissa Ravencroft",
+      "artists": [
+        "Nerissa Ravencroft"
+      ],
+      "channelName": "Nerissa Ravencroft",
+      "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
+      "releaseDate": "2026-12-11T15:00:10.000Z",
+      "publishedAt": "2026-12-11T15:00:10.000Z",
+      "viewCount": 7895,
+      "likeCount": 1149,
+      "duration": 254,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-12T02:56:14.510Z"
+    },
+    {
+      "id": "b2tM4bt4v24",
+      "title": "星街すいせい - ビビデバ / THE FIRST TAKE",
+      "artist": "Hoshimachi Suisei",
+      "artists": [
+        "Hoshimachi Suisei"
+      ],
+      "channelName": "Hoshimachi Suisei",
+      "channelId": "UC5CwaMl1eIgY8h02uZw7u8A",
+      "releaseDate": "2026-12-11T13:00:10.000Z",
+      "publishedAt": "2026-12-11T13:00:10.000Z",
+      "viewCount": 1362827,
+      "likeCount": 75986,
+      "duration": 231,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-12T02:56:14.510Z"
+    },
+    {
+      "id": "-ETsNmFtAfk",
+      "title": "【〈物語〉シリーズコラボ】帰り道 / ラプラス・ダークネス(cover)【歌ってみた】",
+      "artist": "La+ Darknesss",
+      "artists": [
+        "La+ Darknesss"
+      ],
+      "channelName": "La+ Darknesss",
+      "channelId": "UCENwRMx5Yh42zWpzURebzTw",
+      "releaseDate": "2026-12-11T10:00:08.000Z",
+      "publishedAt": "2026-12-11T10:00:08.000Z",
+      "viewCount": 75755,
+      "likeCount": 6833,
+      "duration": 246,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-12T02:56:14.510Z"
+    },
+    {
+      "id": "8v-66M4498Y",
+      "title": "【3D LIVE】ループザルーム/歌詞無しver【ホロライブ/白上フブキ】",
+      "artist": "Shirakami Fubuki",
+      "artists": [
+        "Shirakami Fubuki"
+      ],
+      "channelName": "Shirakami Fubuki",
+      "channelId": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+      "releaseDate": "2026-12-11T09:00:16.000Z",
+      "publishedAt": "2026-12-11T09:00:16.000Z",
+      "viewCount": 52099,
+      "likeCount": 3839,
+      "duration": 138,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-12T02:56:14.510Z"
+    },
     {
       "id": "u5Ubz0kCgAs",
       "title": "ただいま おかえり 帰れる場所",
