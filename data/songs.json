@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T17:29:42.623Z",
+  "generatedAt": "2026-12-13T22:37:28.384Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,7 +14,7 @@
       "stream"
     ]
   },
-  "total": 6559,
+  "total": 6560,
   "sourceTotal": 6812,
   "sourceTotalByTopic": {
     "Original_Song": 4116,
@@ -22,6 +22,24 @@
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "v12nZlRG0ig",
+      "title": "【〈物語〉シリーズコラボ】白金ディスコ / 博衣こより(cover)【歌ってみた】",
+      "artist": "Hakui Koyori",
+      "artists": [
+        "Hakui Koyori"
+      ],
+      "channelName": "Hakui Koyori",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "releaseDate": "2026-12-13T09:00:06.000Z",
+      "publishedAt": "2026-12-13T09:00:06.000Z",
+      "viewCount": 77753,
+      "likeCount": 6182,
+      "duration": 253,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-13T22:37:43.835Z"
+    },
     {
       "id": "KMtCoyrsyAE",
       "title": "Rainmaker",
