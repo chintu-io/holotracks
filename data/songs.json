@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T22:37:28.384Z",
+  "generatedAt": "2026-12-15T07:47:52.483Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,124 @@
       "stream"
     ]
   },
-  "total": 6560,
-  "sourceTotal": 6814,
+  "total": 6566,
+  "sourceTotal": 6819,
   "sourceTotalByTopic": {
-    "Original_Song": 4117,
-    "Music_Cover": 2697
+    "Original_Song": 4120,
+    "Music_Cover": 2699
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "ow6BRmue93w",
+      "title": "K/DA - \"FIRESTARTER\" | AmaLee, Ironmouse, Takanashi Kiara, monii",
+      "artist": "AmaLee",
+      "artists": [
+        "AmaLee"
+      ],
+      "channelName": "AmaLee",
+      "channelId": "UC8THb_fnOptyVgpi3xuCd-A",
+      "releaseDate": "2026-12-14T20:37:26.000Z",
+      "publishedAt": "2026-12-14T20:37:26.000Z",
+      "viewCount": 134891,
+      "likeCount": 8997,
+      "duration": 193,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-15T07:48:07.336Z"
+    },
+    {
+      "id": "wnGxOdhQY68",
+      "title": "Bite The Mind (Instrumental)",
+      "artist": "Yuzuki Choco",
+      "artists": [
+        "Yuzuki Choco"
+      ],
+      "channelName": "Yuzuki Choco",
+      "channelId": "UC1suqwovbL1kzsoaZgFZLKg",
+      "releaseDate": "2026-12-14T15:04:37.000Z",
+      "publishedAt": "2026-12-14T15:04:37.000Z",
+      "viewCount": 141,
+      "likeCount": 11,
+      "duration": 155,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-15T07:48:07.336Z"
+    },
+    {
+      "id": "IWnlGkJPH90",
+      "title": "Bite The Mind",
+      "artist": "Yuzuki Choco",
+      "artists": [
+        "Yuzuki Choco"
+      ],
+      "channelName": "Yuzuki Choco",
+      "channelId": "UC1suqwovbL1kzsoaZgFZLKg",
+      "releaseDate": "2026-12-14T15:02:32.000Z",
+      "publishedAt": "2026-12-14T15:02:32.000Z",
+      "viewCount": 453,
+      "likeCount": 63,
+      "duration": 155,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-15T07:48:07.336Z"
+    },
+    {
+      "id": "NreoDTnBZvY",
+      "title": "IRIS OUT / 常闇トワ×ラプラス・ダークネス ｰ(cover)",
+      "artist": "La+ Darknesss",
+      "artists": [
+        "La+ Darknesss",
+        "Tokoyami Towa"
+      ],
+      "channelName": "Tokoyami Towa",
+      "channelId": "UC1uv2Oq6kNxgATlCiez59hw",
+      "releaseDate": "2026-12-14T12:00:06.000Z",
+      "publishedAt": "2026-12-14T12:00:06.000Z",
+      "viewCount": 356334,
+      "likeCount": 18255,
+      "duration": 150,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-15T07:48:07.336Z"
+    },
+    {
+      "id": "eWHG5bSnot8",
+      "title": "【original】Bite The Mind/癒月ちょこ【ホロライブ/癒月ちょこ】",
+      "artist": "Yuzuki Choco",
+      "artists": [
+        "Yuzuki Choco"
+      ],
+      "channelName": "Yuzuki Choco",
+      "channelId": "UC1suqwovbL1kzsoaZgFZLKg",
+      "releaseDate": "2026-12-14T11:00:11.000Z",
+      "publishedAt": "2026-12-14T11:00:11.000Z",
+      "viewCount": 40037,
+      "likeCount": 4606,
+      "duration": 155,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-15T07:48:07.336Z"
+    },
+    {
+      "id": "s1c3-AJ8NxY",
+      "title": "【ホロドリ】『Holy Hurry Merry Go Round!!』雪花ラミィ/博衣こより (Full ver.)",
+      "artist": "Hakui Koyori",
+      "artists": [
+        "Hakui Koyori",
+        "Yukihana Lamy"
+      ],
+      "channelName": "hololive Dreams",
+      "channelId": "UCawGfU44CZxd2ZVf_VGijbA",
+      "releaseDate": "2026-12-14T10:00:11.000Z",
+      "publishedAt": "2026-12-14T10:00:11.000Z",
+      "viewCount": 16891,
+      "likeCount": 1450,
+      "duration": 227,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-15T07:48:07.336Z"
+    },
     {
       "id": "v12nZlRG0ig",
       "title": "【〈物語〉シリーズコラボ】白金ディスコ / 博衣こより(cover)【歌ってみた】",
