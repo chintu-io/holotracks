@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T14:39:21.265Z",
+  "generatedAt": "2026-12-16T22:25:02.615Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,266 @@
       "stream"
     ]
   },
-  "total": 6572,
-  "sourceTotal": 6823,
+  "total": 6586,
+  "sourceTotal": 6837,
   "sourceTotalByTopic": {
-    "Original_Song": 4123,
+    "Original_Song": 4137,
     "Music_Cover": 2700
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "qLIZrXfJ2_I",
+      "title": "ぺこらいざー (Instrumental)",
+      "artist": "Usada Pekora",
+      "artists": [
+        "Usada Pekora"
+      ],
+      "channelName": "Usada Pekora",
+      "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
+      "releaseDate": "2026-12-16T15:05:25.000Z",
+      "publishedAt": "2026-12-16T15:05:25.000Z",
+      "viewCount": 43,
+      "likeCount": 7,
+      "duration": 221,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T22:25:24.132Z"
+    },
+    {
+      "id": "CNo05ctwXmI",
+      "title": "ふたりはだぶちーず! (Instrumental)",
+      "artist": "Sakura Miko",
+      "artists": [
+        "Sakura Miko"
+      ],
+      "channelName": "Sakura Miko",
+      "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
+      "releaseDate": "2026-12-16T15:05:04.000Z",
+      "publishedAt": "2026-12-16T15:05:04.000Z",
+      "viewCount": 1082,
+      "likeCount": 124,
+      "duration": 213,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T22:25:24.132Z"
+    },
+    {
+      "id": "d8xC8I5RpW8",
+      "title": "ふたりはだぶちーず!",
+      "artist": "Sakura Miko",
+      "artists": [
+        "Sakura Miko"
+      ],
+      "channelName": "Sakura Miko",
+      "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
+      "releaseDate": "2026-12-16T15:02:27.000Z",
+      "publishedAt": "2026-12-16T15:02:27.000Z",
+      "viewCount": 22211,
+      "likeCount": 2546,
+      "duration": 214,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T22:25:24.132Z"
+    },
+    {
+      "id": "G116CvV4kOU",
+      "title": "ぺこらいざー",
+      "artist": "Usada Pekora",
+      "artists": [
+        "Usada Pekora"
+      ],
+      "channelName": "Usada Pekora",
+      "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
+      "releaseDate": "2026-12-16T15:02:21.000Z",
+      "publishedAt": "2026-12-16T15:02:21.000Z",
+      "viewCount": 271,
+      "likeCount": 52,
+      "duration": 224,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T22:25:24.132Z"
+    },
+    {
+      "id": "aydeAENtPyw",
+      "title": "Holiday Dream (Instrumental)",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive Dreams",
+      "channelId": "UCawGfU44CZxd2ZVf_VGijbA",
+      "releaseDate": "2026-12-16T15:01:03.000Z",
+      "publishedAt": "2026-12-16T15:01:03.000Z",
+      "viewCount": 36,
+      "likeCount": 13,
+      "duration": 176,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T22:25:24.132Z"
+    },
+    {
+      "id": "_sWkvSTysnc",
+      "title": "Halulu",
+      "artist": "Pavolia Reine",
+      "artists": [
+        "Pavolia Reine"
+      ],
+      "channelName": "Pavolia Reine",
+      "channelId": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+      "releaseDate": "2026-12-16T15:00:36.000Z",
+      "publishedAt": "2026-12-16T15:00:36.000Z",
+      "viewCount": 104,
+      "likeCount": 37,
+      "duration": 229,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T22:25:24.132Z"
+    },
+    {
+      "id": "aJq_bfvjXkw",
+      "title": "前略、君に捧げるらびゅそんぐ!",
+      "artist": "Momosuzu Nene",
+      "artists": [
+        "Momosuzu Nene"
+      ],
+      "channelName": "Momosuzu Nene",
+      "channelId": "UCAWSyEs_Io8MtpY3m-zqILA",
+      "releaseDate": "2026-12-16T15:00:35.000Z",
+      "publishedAt": "2026-12-16T15:00:35.000Z",
+      "viewCount": 182,
+      "likeCount": 39,
+      "duration": 220,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T22:25:24.132Z"
+    },
+    {
+      "id": "BPF_WqBc5SE",
+      "title": "Halulu (Instrumental)",
+      "artist": "Pavolia Reine",
+      "artists": [
+        "Pavolia Reine"
+      ],
+      "channelName": "Pavolia Reine",
+      "channelId": "UChgTyjG-pdNvxxhdsXfHQ5Q",
+      "releaseDate": "2026-12-16T15:00:30.000Z",
+      "publishedAt": "2026-12-16T15:00:30.000Z",
+      "viewCount": 23,
+      "likeCount": 7,
+      "duration": 229,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T22:25:24.132Z"
+    },
+    {
+      "id": "NZ4w1EDxgrI",
+      "title": "Burning hope (Instrumental)",
+      "artist": "IRyS",
+      "artists": [
+        "IRyS"
+      ],
+      "channelName": "IRyS",
+      "channelId": "UC8rcEBzJSleTkf_-agPM20g",
+      "releaseDate": "2026-12-16T15:00:22.000Z",
+      "publishedAt": "2026-12-16T15:00:22.000Z",
+      "viewCount": 108,
+      "likeCount": 13,
+      "duration": 199,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T22:25:24.132Z"
+    },
+    {
+      "id": "R3IZIALwBgA",
+      "title": "微熱",
+      "artist": "Robocosan",
+      "artists": [
+        "Robocosan"
+      ],
+      "channelName": "Robocosan",
+      "channelId": "UCDqI2jOz0weumE8s7paEk6g",
+      "releaseDate": "2026-12-16T15:00:14.000Z",
+      "publishedAt": "2026-12-16T15:00:14.000Z",
+      "viewCount": 240,
+      "likeCount": 61,
+      "duration": 187,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T22:25:24.132Z"
+    },
+    {
+      "id": "kbuJ_IUbgTE",
+      "title": "Burning hope",
+      "artist": "IRyS",
+      "artists": [
+        "IRyS"
+      ],
+      "channelName": "IRyS",
+      "channelId": "UC8rcEBzJSleTkf_-agPM20g",
+      "releaseDate": "2026-12-16T15:00:08.000Z",
+      "publishedAt": "2026-12-16T15:00:08.000Z",
+      "viewCount": 1874,
+      "likeCount": 436,
+      "duration": 199,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T22:25:24.132Z"
+    },
+    {
+      "id": "xRe2osaLEEc",
+      "title": "前略、君に捧げるらびゅそんぐ! (Instrumental)",
+      "artist": "Momosuzu Nene",
+      "artists": [
+        "Momosuzu Nene"
+      ],
+      "channelName": "Momosuzu Nene",
+      "channelId": "UCAWSyEs_Io8MtpY3m-zqILA",
+      "releaseDate": "2026-12-16T15:00:07.000Z",
+      "publishedAt": "2026-12-16T15:00:07.000Z",
+      "viewCount": 26,
+      "likeCount": 7,
+      "duration": 220,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T22:25:24.132Z"
+    },
+    {
+      "id": "lrFaPcuwC4g",
+      "title": "Holiday Dream",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive Dreams",
+      "channelId": "UCawGfU44CZxd2ZVf_VGijbA",
+      "releaseDate": "2026-12-16T15:00:01.000Z",
+      "publishedAt": "2026-12-16T15:00:01.000Z",
+      "viewCount": 229,
+      "likeCount": 53,
+      "duration": 176,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T22:25:24.132Z"
+    },
+    {
+      "id": "gut5-oqw6VU",
+      "title": "微熱 (Instrumental)",
+      "artist": "Robocosan",
+      "artists": [
+        "Robocosan"
+      ],
+      "channelName": "Robocosan",
+      "channelId": "UCDqI2jOz0weumE8s7paEk6g",
+      "releaseDate": "2026-12-16T15:00:01.000Z",
+      "publishedAt": "2026-12-16T15:00:01.000Z",
+      "viewCount": 29,
+      "likeCount": 8,
+      "duration": 187,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T22:25:24.132Z"
+    },
     {
       "id": "GI9CoV2liP0",
       "title": "【かっこよく歌ってみた】crossing field【一条莉々華/hololive ReGLOSS】",
