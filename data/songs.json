@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T03:15:50.015Z",
+  "generatedAt": "2026-12-16T14:39:21.265Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,50 @@
       "stream"
     ]
   },
-  "total": 6570,
-  "sourceTotal": 6821,
+  "total": 6572,
+  "sourceTotal": 6823,
   "sourceTotalByTopic": {
-    "Original_Song": 4122,
-    "Music_Cover": 2699
+    "Original_Song": 4123,
+    "Music_Cover": 2700
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "GI9CoV2liP0",
+      "title": "【かっこよく歌ってみた】crossing field【一条莉々華/hololive ReGLOSS】",
+      "artist": "Ichijou Ririka",
+      "artists": [
+        "Ichijou Ririka"
+      ],
+      "channelName": "Ichijou Ririka",
+      "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
+      "releaseDate": "2026-12-16T14:01:20.000Z",
+      "publishedAt": "2026-12-16T14:01:20.000Z",
+      "viewCount": 9355,
+      "likeCount": 2531,
+      "duration": 249,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T14:39:38.410Z"
+    },
+    {
+      "id": "h3U4bt6SsCY",
+      "title": "【ホロドリ】『Bloomin'』大空スバル (Full ver.)",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive Dreams",
+      "channelId": "UCawGfU44CZxd2ZVf_VGijbA",
+      "releaseDate": "2026-12-16T11:30:12.000Z",
+      "publishedAt": "2026-12-16T11:30:12.000Z",
+      "viewCount": 2689,
+      "likeCount": 558,
+      "duration": 194,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T14:39:38.410Z"
+    },
     {
       "id": "MrNlGFWm5e4",
       "title": "【Original】Observer/水宮枢【officialMV】",
