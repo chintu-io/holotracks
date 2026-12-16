@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T07:47:52.483Z",
+  "generatedAt": "2026-12-16T03:15:50.015Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,86 @@
       "stream"
     ]
   },
-  "total": 6566,
-  "sourceTotal": 6819,
+  "total": 6570,
+  "sourceTotal": 6821,
   "sourceTotalByTopic": {
-    "Original_Song": 4120,
+    "Original_Song": 4122,
     "Music_Cover": 2699
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "MrNlGFWm5e4",
+      "title": "【Original】Observer/水宮枢【officialMV】",
+      "artist": "Mizumiya Su",
+      "artists": [
+        "Mizumiya Su"
+      ],
+      "channelName": "Mizumiya Su",
+      "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
+      "releaseDate": "2026-12-15T11:00:16.000Z",
+      "publishedAt": "2026-12-15T11:00:16.000Z",
+      "viewCount": 147756,
+      "likeCount": 12079,
+      "duration": 184,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T03:16:01.545Z"
+    },
+    {
+      "id": "gEh6yfGcnsQ",
+      "title": "【ホロドリ】『Bloomin'』大空スバル (Official Music Video)",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive Dreams",
+      "channelId": "UCawGfU44CZxd2ZVf_VGijbA",
+      "releaseDate": "2026-12-15T11:00:10.000Z",
+      "publishedAt": "2026-12-15T11:00:10.000Z",
+      "viewCount": 45459,
+      "likeCount": 3073,
+      "duration": 103,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T03:16:01.545Z"
+    },
+    {
+      "id": "LKvH937_lSs",
+      "title": "オーバード / ラプラス・ダークネス - cover",
+      "artist": "La+ Darknesss",
+      "artists": [
+        "La+ Darknesss"
+      ],
+      "channelName": "La+ Darknesss",
+      "channelId": "UCENwRMx5Yh42zWpzURebzTw",
+      "releaseDate": "2026-12-15T10:00:10.000Z",
+      "publishedAt": "2026-12-15T10:00:10.000Z",
+      "viewCount": 127247,
+      "likeCount": 10830,
+      "duration": 201,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T03:16:01.545Z"
+    },
+    {
+      "id": "Xvc4btNdHfY",
+      "title": "1/6の夢旅人2002/樋口了一 / 角巻わため(Cover)",
+      "artist": "Tsunomaki Watame",
+      "artists": [
+        "Tsunomaki Watame"
+      ],
+      "channelName": "Tsunomaki Watame",
+      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
+      "releaseDate": "2026-12-15T10:00:07.000Z",
+      "publishedAt": "2026-12-15T10:00:07.000Z",
+      "viewCount": 145975,
+      "likeCount": 10831,
+      "duration": 238,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-16T03:16:01.545Z"
+    },
     {
       "id": "ow6BRmue93w",
       "title": "K/DA - \"FIRESTARTER\" | AmaLee, Ironmouse, Takanashi Kiara, monii",
