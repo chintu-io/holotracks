@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T22:25:02.615Z",
+  "generatedAt": "2026-12-17T15:34:02.336Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,32 @@
       "stream"
     ]
   },
-  "total": 6586,
-  "sourceTotal": 6838,
+  "total": 6587,
+  "sourceTotal": 6839,
   "sourceTotalByTopic": {
-    "Original_Song": 4138,
+    "Original_Song": 4139,
     "Music_Cover": 2700
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "DQK5686ju5I",
+      "title": "【ホロドリ】『NEVERLAND』Hakos Baelz (Official Music Video)",
+      "artist": "Hakos Baelz",
+      "artists": [
+        "Hakos Baelz"
+      ],
+      "channelName": "hololive Dreams",
+      "channelId": "UCawGfU44CZxd2ZVf_VGijbA",
+      "releaseDate": "2026-12-17T11:00:34.000Z",
+      "publishedAt": "2026-12-17T11:00:34.000Z",
+      "viewCount": 18908,
+      "likeCount": 1910,
+      "duration": 121,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-17T15:34:12.647Z"
+    },
     {
       "id": "qLIZrXfJ2_I",
       "title": "ぺこらいざー (Instrumental)",
