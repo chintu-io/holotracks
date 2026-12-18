@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T15:34:02.336Z",
+  "generatedAt": "2026-12-18T23:11:34.484Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,32 @@
       "stream"
     ]
   },
-  "total": 6587,
-  "sourceTotal": 6839,
+  "total": 6588,
+  "sourceTotal": 6841,
   "sourceTotalByTopic": {
-    "Original_Song": 4139,
+    "Original_Song": 4141,
     "Music_Cover": 2700
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "aSawOQ8BgoE",
+      "title": "【ホロドリ】『NEVERLAND』Hakos Baelz (Full ver.)",
+      "artist": "Hakos Baelz",
+      "artists": [
+        "Hakos Baelz"
+      ],
+      "channelName": "hololive Dreams",
+      "channelId": "UCawGfU44CZxd2ZVf_VGijbA",
+      "releaseDate": "2026-12-18T12:00:04.000Z",
+      "publishedAt": "2026-12-18T12:00:04.000Z",
+      "viewCount": 10483,
+      "likeCount": 1128,
+      "duration": 226,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-18T23:11:52.133Z"
+    },
     {
       "id": "DQK5686ju5I",
       "title": "【ホロドリ】『NEVERLAND』Hakos Baelz (Official Music Video)",
