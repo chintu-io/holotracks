@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T08:11:48.903Z",
+  "generatedAt": "2026-12-19T14:24:16.133Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,50 @@
       "stream"
     ]
   },
-  "total": 6589,
-  "sourceTotal": 6841,
+  "total": 6591,
+  "sourceTotal": 6842,
   "sourceTotalByTopic": {
-    "Original_Song": 4141,
+    "Original_Song": 4142,
     "Music_Cover": 2700
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "CpPkI5bdkZw",
+      "title": "君のグレア / 清澄ライラ【demo】",
+      "artist": "UNIT B [Pre",
+      "artists": [
+        "UNIT B [Pre"
+      ],
+      "channelName": "UNIT B [Pre-Debut]",
+      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
+      "releaseDate": "2026-12-19T11:10:21.000Z",
+      "publishedAt": "2026-12-19T11:10:21.000Z",
+      "viewCount": 7630,
+      "likeCount": 2215,
+      "duration": 107,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-19T14:24:31.453Z"
+    },
+    {
+      "id": "pmsbKKBT2zQ",
+      "title": "【ホロドリ】『ウィンターマジック』尾丸ポルカ (Official Music Video)",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive Dreams",
+      "channelId": "UCawGfU44CZxd2ZVf_VGijbA",
+      "releaseDate": "2026-12-19T11:00:39.000Z",
+      "publishedAt": "2026-12-19T11:00:39.000Z",
+      "viewCount": 5316,
+      "likeCount": 980,
+      "duration": 145,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-19T14:24:31.453Z"
+    },
     {
       "id": "koebTsNjCNw",
       "title": "Nerissa - Fear and Hope【Shattered Legends Opening】",
