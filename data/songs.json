@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T15:54:54.429Z",
+  "generatedAt": "2026-12-21T17:28:55.401Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,32 @@
       "stream"
     ]
   },
-  "total": 6592,
-  "sourceTotal": 6843,
+  "total": 6593,
+  "sourceTotal": 6845,
   "sourceTotalByTopic": {
-    "Original_Song": 4143,
-    "Music_Cover": 2700
+    "Original_Song": 4144,
+    "Music_Cover": 2701
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "6QcMp9TUQ_Q",
+      "title": "【ホロドリ】『Bloom Again』一条莉々華 (Official Music Video)",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive Dreams",
+      "channelId": "UCawGfU44CZxd2ZVf_VGijbA",
+      "releaseDate": "2026-12-21T11:00:22.000Z",
+      "publishedAt": "2026-12-21T11:00:22.000Z",
+      "viewCount": 31716,
+      "likeCount": 2788,
+      "duration": 134,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-21T17:29:02.152Z"
+    },
     {
       "id": "HslJHTDEaJQ",
       "title": "【ホロドリ】『ウィンターマジック』尾丸ポルカ (Full ver.)",
