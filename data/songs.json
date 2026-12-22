@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T11:54:23.443Z",
+  "generatedAt": "2026-12-22T18:22:58.733Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,86 @@
       "stream"
     ]
   },
-  "total": 6597,
-  "sourceTotal": 6844,
+  "total": 6601,
+  "sourceTotal": 6849,
   "sourceTotalByTopic": {
-    "Original_Song": 4145,
+    "Original_Song": 4150,
     "Music_Cover": 2699
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "K7vKdOOX794",
+      "title": "たいくつ♡ロマンティカ",
+      "artist": "Tsunomaki Watame",
+      "artists": [
+        "Tsunomaki Watame"
+      ],
+      "channelName": "Tsunomaki Watame",
+      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
+      "releaseDate": "2026-12-22T15:04:25.000Z",
+      "publishedAt": "2026-12-22T15:04:25.000Z",
+      "viewCount": 39,
+      "likeCount": 9,
+      "duration": 185,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-22T18:23:04.174Z"
+    },
+    {
+      "id": "KoNY_0Dpey4",
+      "title": "WAYWARD",
+      "artist": "Tsunomaki Watame",
+      "artists": [
+        "Tsunomaki Watame"
+      ],
+      "channelName": "Tsunomaki Watame",
+      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
+      "releaseDate": "2026-12-22T15:04:09.000Z",
+      "publishedAt": "2026-12-22T15:04:09.000Z",
+      "viewCount": 64,
+      "likeCount": 8,
+      "duration": 212,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-22T18:23:04.174Z"
+    },
+    {
+      "id": "WVeiSVR2OQU",
+      "title": "リスポーン!!",
+      "artist": "Tsunomaki Watame",
+      "artists": [
+        "Tsunomaki Watame"
+      ],
+      "channelName": "Tsunomaki Watame",
+      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
+      "releaseDate": "2026-12-22T15:01:48.000Z",
+      "publishedAt": "2026-12-22T15:01:48.000Z",
+      "viewCount": 21,
+      "likeCount": 5,
+      "duration": 210,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-22T18:23:04.174Z"
+    },
+    {
+      "id": "UsENQU490vs",
+      "title": "VOICE / 博衣こより【 小池竜暉 】(Official)",
+      "artist": "Hakui Koyori",
+      "artists": [
+        "Hakui Koyori"
+      ],
+      "channelName": "Hakui Koyori",
+      "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
+      "releaseDate": "2026-12-22T12:00:10.000Z",
+      "publishedAt": "2026-12-22T12:00:10.000Z",
+      "viewCount": 39583,
+      "likeCount": 4810,
+      "duration": 229,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-22T18:23:04.174Z"
+    },
     {
       "id": "hBza8qua1Uc",
       "title": "Boredom♡Romantica",
