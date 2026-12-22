@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T18:22:58.733Z",
+  "generatedAt": "2026-12-22T23:22:50.728Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,10 +14,10 @@
       "stream"
     ]
   },
-  "total": 6601,
-  "sourceTotal": 6849,
+  "total": 6602,
+  "sourceTotal": 6850,
   "sourceTotalByTopic": {
-    "Original_Song": 4150,
+    "Original_Song": 4151,
     "Music_Cover": 2699
   },
   "pagesFetched": 132,
@@ -93,6 +93,24 @@
       "songType": "original",
       "source": "Holodex",
       "statisticsCheckedAt": "2026-12-22T18:23:04.174Z"
+    },
+    {
+      "id": "Gu-RSpxA9rA",
+      "title": "【ホロドリ】『Bloom Again』一条莉々華 (Full ver.)",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive Dreams",
+      "channelId": "UCawGfU44CZxd2ZVf_VGijbA",
+      "releaseDate": "2026-12-22T11:32:42.000Z",
+      "publishedAt": "2026-12-22T11:32:42.000Z",
+      "viewCount": 9410,
+      "likeCount": 1078,
+      "duration": 212,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-22T23:22:56.426Z"
     },
     {
       "id": "hBza8qua1Uc",
