@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T04:27:32.707Z",
+  "generatedAt": "2026-12-22T11:54:23.443Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,68 @@
       "stream"
     ]
   },
-  "total": 6594,
-  "sourceTotal": 6841,
+  "total": 6597,
+  "sourceTotal": 6844,
   "sourceTotalByTopic": {
-    "Original_Song": 4142,
+    "Original_Song": 4145,
     "Music_Cover": 2699
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "hBza8qua1Uc",
+      "title": "Boredom♡Romantica",
+      "artist": "Tsunomaki Watame",
+      "artists": [
+        "Tsunomaki Watame"
+      ],
+      "channelName": "Tsunomaki Watame",
+      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
+      "releaseDate": "2026-12-22T10:00:12.000Z",
+      "publishedAt": "2026-12-22T10:00:12.000Z",
+      "viewCount": 0,
+      "likeCount": 0,
+      "duration": 185,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-22T11:54:28.893Z"
+    },
+    {
+      "id": "ER4_QY5NK2Q",
+      "title": "RESPAWN!!",
+      "artist": "Tsunomaki Watame",
+      "artists": [
+        "Tsunomaki Watame"
+      ],
+      "channelName": "Tsunomaki Watame",
+      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
+      "releaseDate": "2026-12-22T10:00:11.000Z",
+      "publishedAt": "2026-12-22T10:00:11.000Z",
+      "viewCount": 0,
+      "likeCount": 0,
+      "duration": 210,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-22T11:54:28.893Z"
+    },
+    {
+      "id": "hMunRjXqQqo",
+      "title": "WAYWARD",
+      "artist": "Tsunomaki Watame",
+      "artists": [
+        "Tsunomaki Watame"
+      ],
+      "channelName": "Tsunomaki Watame",
+      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
+      "releaseDate": "2026-12-22T10:00:10.000Z",
+      "publishedAt": "2026-12-22T10:00:10.000Z",
+      "viewCount": 0,
+      "likeCount": 0,
+      "duration": 212,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-22T11:54:28.893Z"
+    },
     {
       "id": "d2oIj0pCJGE",
       "title": "3CLIPSE",
