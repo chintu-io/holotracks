@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T17:28:55.401Z",
+  "generatedAt": "2026-12-22T04:27:32.707Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,32 @@
       "stream"
     ]
   },
-  "total": 6593,
-  "sourceTotal": 6845,
+  "total": 6594,
+  "sourceTotal": 6841,
   "sourceTotalByTopic": {
-    "Original_Song": 4144,
-    "Music_Cover": 2701
+    "Original_Song": 4142,
+    "Music_Cover": 2699
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "d2oIj0pCJGE",
+      "title": "3CLIPSE",
+      "artist": "Octavio",
+      "artists": [
+        "Octavio"
+      ],
+      "channelName": "Octavio",
+      "channelId": "UCLk1hcmxg8rJ3Nm1_GvxTRA",
+      "releaseDate": "2026-12-22T02:30:17.000Z",
+      "publishedAt": "2026-12-22T02:30:17.000Z",
+      "viewCount": 2521,
+      "likeCount": 1204,
+      "duration": 203,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-22T04:27:37.234Z"
+    },
     {
       "id": "6QcMp9TUQ_Q",
       "title": "【ホロドリ】『Bloom Again』一条莉々華 (Official Music Video)",
