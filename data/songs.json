@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T10:35:32.145Z",
+  "generatedAt": "2026-12-23T17:38:47.320Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,7 +14,7 @@
       "stream"
     ]
   },
-  "total": 6603,
+  "total": 6604,
   "sourceTotal": 6853,
   "sourceTotalByTopic": {
     "Original_Song": 4152,
@@ -22,6 +22,24 @@
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "mZDAC5Sl2hw",
+      "title": "星街すいせい - だって僕は / THE FIRST TAKE",
+      "artist": "Hoshimachi Suisei",
+      "artists": [
+        "Hoshimachi Suisei"
+      ],
+      "channelName": "Hoshimachi Suisei",
+      "channelId": "UC5CwaMl1eIgY8h02uZw7u8A",
+      "releaseDate": "2026-12-23T13:00:09.000Z",
+      "publishedAt": "2026-12-23T13:00:09.000Z",
+      "viewCount": 410314,
+      "likeCount": 24723,
+      "duration": 270,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-23T17:38:52.931Z"
+    },
     {
       "id": "SioBX3EgF1g",
       "title": "たいくつ♡ロマンティカ feat.ニア・リストン/角巻わため【original】",
