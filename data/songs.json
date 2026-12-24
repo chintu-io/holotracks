@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T17:38:47.320Z",
+  "generatedAt": "2026-12-24T09:32:19.239Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,7 +14,7 @@
       "stream"
     ]
   },
-  "total": 6604,
+  "total": 6605,
   "sourceTotal": 6853,
   "sourceTotalByTopic": {
     "Original_Song": 4152,
@@ -22,6 +22,24 @@
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "C5E3kxfmNjA",
+      "title": "【歌ってみた】 Trancing Pulse - Triad Primus/トライアドプリムス w/@AnyaMelfissa @PavoliaReine 【holoro cover】",
+      "artist": "Kureiji Ollie",
+      "artists": [
+        "Kureiji Ollie"
+      ],
+      "channelName": "Kureiji Ollie",
+      "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
+      "releaseDate": "2026-12-24T03:00:06.000Z",
+      "publishedAt": "2026-12-24T03:00:06.000Z",
+      "viewCount": 14085,
+      "likeCount": 2445,
+      "duration": 305,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-24T09:32:24.101Z"
+    },
     {
       "id": "mZDAC5Sl2hw",
       "title": "星街すいせい - だって僕は / THE FIRST TAKE",
