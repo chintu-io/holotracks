@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T09:32:19.239Z",
+  "generatedAt": "2026-12-24T16:53:11.559Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,50 @@
       "stream"
     ]
   },
-  "total": 6605,
-  "sourceTotal": 6853,
+  "total": 6607,
+  "sourceTotal": 6856,
   "sourceTotalByTopic": {
-    "Original_Song": 4152,
+    "Original_Song": 4155,
     "Music_Cover": 2701
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "LJ8SDYuz0Lk",
+      "title": "曖昧コースター / UNIT B【demo】",
+      "artist": "UNIT B [Pre",
+      "artists": [
+        "UNIT B [Pre"
+      ],
+      "channelName": "UNIT B [Pre-Debut]",
+      "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
+      "releaseDate": "2026-12-24T10:40:08.000Z",
+      "publishedAt": "2026-12-24T10:40:08.000Z",
+      "viewCount": 14242,
+      "likeCount": 1947,
+      "duration": 57,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-24T16:53:18.838Z"
+    },
+    {
+      "id": "FP1UdnS7G1o",
+      "title": "Santa Baby",
+      "artist": "Ayunda Risu",
+      "artists": [
+        "Ayunda Risu"
+      ],
+      "channelName": "Ayunda Risu",
+      "channelId": "UCOyYb1c43VlX9rc_lT6NKQw",
+      "releaseDate": "2026-12-24T10:03:58.000Z",
+      "publishedAt": "2026-12-24T10:03:58.000Z",
+      "viewCount": 64,
+      "likeCount": 18,
+      "duration": 215,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-24T16:53:18.838Z"
+    },
     {
       "id": "C5E3kxfmNjA",
       "title": "【歌ってみた】 Trancing Pulse - Triad Primus/トライアドプリムス w/@AnyaMelfissa @PavoliaReine 【holoro cover】",
