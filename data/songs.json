@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T08:20:29.275Z",
+  "generatedAt": "2026-12-25T15:51:09.311Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,72 @@
       "stream"
     ]
   },
-  "total": 6607,
-  "sourceTotal": 6857,
+  "total": 6610,
+  "sourceTotal": 6861,
   "sourceTotalByTopic": {
-    "Original_Song": 4154,
-    "Music_Cover": 2703
+    "Original_Song": 4156,
+    "Music_Cover": 2705
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "oH10Bd3oK7I",
+      "title": "【おちゃめ機能】アソビ★まわり隊!が吹っ切れた【歌ってみた/ホロライブ】",
+      "artist": "Achichi Mela",
+      "artists": [
+        "Achichi Mela",
+        "ASOBI★MAWARI",
+        "Sorashina Sopia",
+        "Suzuna Tsuzuri"
+      ],
+      "channelName": "Achichi Mela",
+      "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
+      "releaseDate": "2026-12-25T11:00:09.000Z",
+      "publishedAt": "2026-12-25T11:00:09.000Z",
+      "viewCount": 65925,
+      "likeCount": 8688,
+      "duration": 93,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-25T15:51:15.532Z"
+    },
+    {
+      "id": "m0hjqPXYl2o",
+      "title": "【ホロドリ】『花言葉』ときのそら/AZKi/風真いろは (Official Music Video)",
+      "artist": "AZKi",
+      "artists": [
+        "AZKi",
+        "Kazama Iroha"
+      ],
+      "channelName": "hololive Dreams",
+      "channelId": "UCawGfU44CZxd2ZVf_VGijbA",
+      "releaseDate": "2026-12-25T10:00:09.000Z",
+      "publishedAt": "2026-12-25T10:00:09.000Z",
+      "viewCount": 28757,
+      "likeCount": 2848,
+      "duration": 121,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-25T15:51:15.532Z"
+    },
+    {
+      "id": "SzKFdSBoXng",
+      "title": "ReGLOSS 'Gratitune'  Performance Video from AR LIVE『X-ReCHORD』",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive ReGLOSS",
+      "channelId": "UC10wVt6hoQiwySRhz7RdOUA",
+      "releaseDate": "2026-12-25T09:30:07.000Z",
+      "publishedAt": "2026-12-25T09:30:07.000Z",
+      "viewCount": 26015,
+      "likeCount": 2203,
+      "duration": 180,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-25T15:51:15.532Z"
+    },
     {
       "id": "LJ8SDYuz0Lk",
       "title": "曖昧コースター / UNIT B【demo】",
