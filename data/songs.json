@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T16:53:11.559Z",
+  "generatedAt": "2026-12-25T08:20:29.275Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -15,10 +15,10 @@
     ]
   },
   "total": 6607,
-  "sourceTotal": 6856,
+  "sourceTotal": 6857,
   "sourceTotalByTopic": {
-    "Original_Song": 4155,
-    "Music_Cover": 2701
+    "Original_Song": 4154,
+    "Music_Cover": 2703
   },
   "pagesFetched": 132,
   "songs": [
@@ -54,7 +54,7 @@
       "viewCount": 64,
       "likeCount": 18,
       "duration": 215,
-      "songType": "original",
+      "songType": "cover",
       "source": "Holodex",
       "statisticsCheckedAt": "2026-12-24T16:53:18.838Z"
     },
