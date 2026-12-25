@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T15:51:09.311Z",
+  "generatedAt": "2026-12-25T20:57:14.816Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,50 @@
       "stream"
     ]
   },
-  "total": 6610,
-  "sourceTotal": 6861,
+  "total": 6612,
+  "sourceTotal": 6863,
   "sourceTotalByTopic": {
-    "Original_Song": 4156,
-    "Music_Cover": 2705
+    "Original_Song": 4157,
+    "Music_Cover": 2706
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "Ep-m_Uet_O0",
+      "title": "Merry Go Home",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive VTuber Group",
+      "channelId": "UCJFZiqLMntJufDCHc6bQixg",
+      "releaseDate": "2026-12-25T15:04:06.000Z",
+      "publishedAt": "2026-12-25T15:04:06.000Z",
+      "viewCount": 6838,
+      "likeCount": 897,
+      "duration": 247,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-25T20:57:19.925Z"
+    },
+    {
+      "id": "TITYRrRucw4",
+      "title": "Merry Go Home (Instrumental)",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive VTuber Group",
+      "channelId": "UCJFZiqLMntJufDCHc6bQixg",
+      "releaseDate": "2026-12-25T15:02:39.000Z",
+      "publishedAt": "2026-12-25T15:02:39.000Z",
+      "viewCount": 622,
+      "likeCount": 49,
+      "duration": 247,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-25T20:57:19.925Z"
+    },
     {
       "id": "oH10Bd3oK7I",
       "title": "【おちゃめ機能】アソビ★まわり隊!が吹っ切れた【歌ってみた/ホロライブ】",
