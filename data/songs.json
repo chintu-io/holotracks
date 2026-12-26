@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T20:57:14.816Z",
+  "generatedAt": "2026-12-26T06:49:12.809Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,50 @@
       "stream"
     ]
   },
-  "total": 6612,
-  "sourceTotal": 6863,
+  "total": 6614,
+  "sourceTotal": 6865,
   "sourceTotalByTopic": {
     "Original_Song": 4157,
-    "Music_Cover": 2706
+    "Music_Cover": 2708
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "9oLBcswTYVE",
+      "title": "【3D LIVE】ブラフマン/歌詞無しver【ホロライブ/白上フブキ】",
+      "artist": "Shirakami Fubuki",
+      "artists": [
+        "Shirakami Fubuki"
+      ],
+      "channelName": "Shirakami Fubuki",
+      "channelId": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+      "releaseDate": "2026-12-26T04:23:10.000Z",
+      "publishedAt": "2026-12-26T04:23:10.000Z",
+      "viewCount": 8708,
+      "likeCount": 1715,
+      "duration": 191,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-26T06:49:17.256Z"
+    },
+    {
+      "id": "DONdIJ46q6c",
+      "title": "I don' t wanna get out of futon (布団の中から出たくない) / Covered by Banzoin Hakka【歌ってみた】",
+      "artist": "Banzoin Hakka",
+      "artists": [
+        "Banzoin Hakka"
+      ],
+      "channelName": "Banzoin Hakka",
+      "channelId": "UC7gxU6NXjKF1LrgOddPzgTw",
+      "releaseDate": "2026-12-26T02:00:09.000Z",
+      "publishedAt": "2026-12-26T02:00:09.000Z",
+      "viewCount": 3530,
+      "likeCount": 1055,
+      "duration": 252,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-26T06:49:17.256Z"
+    },
     {
       "id": "Ep-m_Uet_O0",
       "title": "Merry Go Home",
