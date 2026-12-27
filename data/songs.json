@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T13:49:50.976Z",
+  "generatedAt": "2026-12-27T14:53:35.369Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,50 @@
       "stream"
     ]
   },
-  "total": 6616,
-  "sourceTotal": 6866,
+  "total": 6618,
+  "sourceTotal": 6867,
   "sourceTotalByTopic": {
     "Original_Song": 4157,
-    "Music_Cover": 2709
+    "Music_Cover": 2710
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "nJm5yr_f5Qs",
+      "title": "僕らは今のなかで / 戌神ころね × 天音かなた(cover)",
+      "artist": "Inugami Korone",
+      "artists": [
+        "Inugami Korone"
+      ],
+      "channelName": "Inugami Korone",
+      "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
+      "releaseDate": "2026-12-27T12:00:10.000Z",
+      "publishedAt": "2026-12-27T12:00:10.000Z",
+      "viewCount": 142612,
+      "likeCount": 24761,
+      "duration": 278,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-27T14:53:40.944Z"
+    },
+    {
+      "id": "forjBPOk6LI",
+      "title": "風のアンセム(feat. suis from ヨルシカ) / 虎金妃笑虎 × 輪堂千速(cover)【Eve /歌ってみた】",
+      "artist": "Koganei Niko",
+      "artists": [
+        "Koganei Niko"
+      ],
+      "channelName": "hololive FLOW GLOW",
+      "channelId": "UCu2n3qHuOuQIygREMnWeQWg",
+      "releaseDate": "2026-12-27T10:00:08.000Z",
+      "publishedAt": "2026-12-27T10:00:08.000Z",
+      "viewCount": 30666,
+      "likeCount": 3117,
+      "duration": 225,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-27T14:53:40.944Z"
+    },
     {
       "id": "HUWNDEPGJpk",
       "title": "未完成婚姻論 /黒上フブキ(cover)",
