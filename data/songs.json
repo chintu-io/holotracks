@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T14:53:35.369Z",
+  "generatedAt": "2026-12-27T19:14:52.820Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,86 @@
       "stream"
     ]
   },
-  "total": 6618,
-  "sourceTotal": 6867,
+  "total": 6622,
+  "sourceTotal": 6871,
   "sourceTotalByTopic": {
-    "Original_Song": 4157,
+    "Original_Song": 4161,
     "Music_Cover": 2710
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "T5m4IWuD_Cw",
+      "title": "いまも、ここに(『終焉の揺り籠』より)",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive English",
+      "channelId": "UCotXwY6s8pWmuWd_snKYjhg",
+      "releaseDate": "2026-12-27T15:00:39.000Z",
+      "publishedAt": "2026-12-27T15:00:39.000Z",
+      "viewCount": 420,
+      "likeCount": 100,
+      "duration": 166,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-27T19:14:58.067Z"
+    },
+    {
+      "id": "lWEVTPwL1Gc",
+      "title": "いまも、ここに(『終焉の揺り籠』より) (Instrumental)",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive English",
+      "channelId": "UCotXwY6s8pWmuWd_snKYjhg",
+      "releaseDate": "2026-12-27T15:00:34.000Z",
+      "publishedAt": "2026-12-27T15:00:34.000Z",
+      "viewCount": 63,
+      "likeCount": 15,
+      "duration": 166,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-27T19:14:58.067Z"
+    },
+    {
+      "id": "KPzuUQZYraI",
+      "title": "春呼びの詩(『雪降る静寂の時』より)",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive English",
+      "channelId": "UCotXwY6s8pWmuWd_snKYjhg",
+      "releaseDate": "2026-12-27T15:00:07.000Z",
+      "publishedAt": "2026-12-27T15:00:07.000Z",
+      "viewCount": 434,
+      "likeCount": 84,
+      "duration": 132,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-27T19:14:58.067Z"
+    },
+    {
+      "id": "es4Wn9xJzsk",
+      "title": "春呼びの詩(『雪降る静寂の時』より) (Instrumental)",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive English",
+      "channelId": "UCotXwY6s8pWmuWd_snKYjhg",
+      "releaseDate": "2026-12-27T15:00:04.000Z",
+      "publishedAt": "2026-12-27T15:00:04.000Z",
+      "viewCount": 66,
+      "likeCount": 10,
+      "duration": 132,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-27T19:14:58.067Z"
+    },
     {
       "id": "nJm5yr_f5Qs",
       "title": "僕らは今のなかで / 戌神ころね × 天音かなた(cover)",
