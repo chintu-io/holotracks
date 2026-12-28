@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T19:14:52.820Z",
+  "generatedAt": "2026-12-28T10:29:15.442Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,34 @@
       "stream"
     ]
   },
-  "total": 6622,
-  "sourceTotal": 6871,
+  "total": 6623,
+  "sourceTotal": 6872,
   "sourceTotalByTopic": {
     "Original_Song": 4161,
-    "Music_Cover": 2710
+    "Music_Cover": 2711
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "Y1OdONXfcjo",
+      "title": "めにしゅき♡ラッシュっしゅ! - 尾丸ポルカ/不知火フレア/儒烏風亭らでん/虎金妃笑虎(cover)",
+      "artist": "Koganei Niko",
+      "artists": [
+        "Koganei Niko",
+        "Omaru Polka",
+        "Shiranui Flare"
+      ],
+      "channelName": "Omaru Polka",
+      "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
+      "releaseDate": "2026-12-28T09:00:09.000Z",
+      "publishedAt": "2026-12-28T09:00:09.000Z",
+      "viewCount": 9753,
+      "likeCount": 3219,
+      "duration": 242,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-28T10:29:20.346Z"
+    },
     {
       "id": "T5m4IWuD_Cw",
       "title": "いまも、ここに(『終焉の揺り籠』より)",
