@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T10:29:15.442Z",
+  "generatedAt": "2026-12-29T11:23:29.372Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,50 @@
       "stream"
     ]
   },
-  "total": 6623,
-  "sourceTotal": 6872,
+  "total": 6625,
+  "sourceTotal": 6874,
   "sourceTotalByTopic": {
-    "Original_Song": 4161,
-    "Music_Cover": 2711
+    "Original_Song": 4162,
+    "Music_Cover": 2712
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "0N64CuLsU6g",
+      "title": "ファンファーレ ｰ 玉置浩二  / 鷹嶺ルイ (cover)",
+      "artist": "Takane Lui",
+      "artists": [
+        "Takane Lui"
+      ],
+      "channelName": "Takane Lui",
+      "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+      "releaseDate": "2026-12-29T07:30:06.000Z",
+      "publishedAt": "2026-12-29T07:30:06.000Z",
+      "viewCount": 31245,
+      "likeCount": 3202,
+      "duration": 221,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-29T11:23:36.658Z"
+    },
+    {
+      "id": "OmtGDXv3IRA",
+      "title": "Catch Your Name - HOLOSTARS English",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "HOLOSTARS English",
+      "channelId": "UCJxZpzx4wHzEYD-eCiZPikg",
+      "releaseDate": "2026-12-29T04:26:17.000Z",
+      "publishedAt": "2026-12-29T04:26:17.000Z",
+      "viewCount": 13027,
+      "likeCount": 2568,
+      "duration": 205,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-29T11:23:36.658Z"
+    },
     {
       "id": "Y1OdONXfcjo",
       "title": "めにしゅき♡ラッシュっしゅ! - 尾丸ポルカ/不知火フレア/儒烏風亭らでん/虎金妃笑虎(cover)",
