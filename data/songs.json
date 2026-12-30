@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T00:01:40.425Z",
+  "generatedAt": "2026-12-30T14:45:12.958Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,7 +14,7 @@
       "stream"
     ]
   },
-  "total": 6627,
+  "total": 6628,
   "sourceTotal": 6876,
   "sourceTotalByTopic": {
     "Original_Song": 4162,
@@ -22,6 +22,24 @@
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "FPcUV-QbusI",
+      "title": "??? covered by 鈴鳴つづり ホロライブ",
+      "artist": "Suzuna Tsuzuri",
+      "artists": [
+        "Suzuna Tsuzuri"
+      ],
+      "channelName": "Suzuna Tsuzuri",
+      "channelId": "UCy9mgxB8pn2C4aNK_MPthDQ",
+      "releaseDate": "2026-12-30T10:00:09.000Z",
+      "publishedAt": "2026-12-30T10:00:09.000Z",
+      "viewCount": 94829,
+      "likeCount": 10239,
+      "duration": 182,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-30T14:45:20.175Z"
+    },
     {
       "id": "C2udsIHUdQY",
       "title": "【Group Cover】Passion/Sanctuary | GX Aura's Winteraura Concert 2026",
