@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:45:12.958Z",
+  "generatedAt": "2026-12-31T16:33:56.210Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,68 @@
       "stream"
     ]
   },
-  "total": 6628,
-  "sourceTotal": 6875,
+  "total": 6632,
+  "sourceTotal": 6879,
   "sourceTotalByTopic": {
-    "Original_Song": 4162,
+    "Original_Song": 4166,
     "Music_Cover": 2713
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "htlMTH3y5WU",
+      "title": "鬼獣乱舞",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive VTuber Group",
+      "channelId": "UCJFZiqLMntJufDCHc6bQixg",
+      "releaseDate": "2026-12-31T15:03:25.000Z",
+      "publishedAt": "2026-12-31T15:03:25.000Z",
+      "viewCount": 65,
+      "likeCount": 18,
+      "duration": 230,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-31T16:34:01.054Z"
+    },
+    {
+      "id": "nQTNpa4te5g",
+      "title": "鬼獣乱舞 (Instrumental)",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive VTuber Group",
+      "channelId": "UCJFZiqLMntJufDCHc6bQixg",
+      "releaseDate": "2026-12-31T15:03:05.000Z",
+      "publishedAt": "2026-12-31T15:03:05.000Z",
+      "viewCount": 11,
+      "likeCount": 4,
+      "duration": 230,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-31T16:34:01.054Z"
+    },
+    {
+      "id": "JMOxvo-cZr0",
+      "title": "【MV】鬼獣乱舞 / いろはにほへっと あやふぶみ【 #いろはにほへっとあやふぶみ 】",
+      "artist": "Hololive Official",
+      "artists": [
+        "Hololive Official"
+      ],
+      "channelName": "hololive VTuber Group",
+      "channelId": "UCJFZiqLMntJufDCHc6bQixg",
+      "releaseDate": "2026-12-31T09:55:10.000Z",
+      "publishedAt": "2026-12-31T09:55:10.000Z",
+      "viewCount": 90792,
+      "likeCount": 8258,
+      "duration": 232,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-31T16:34:01.054Z"
+    },
     {
       "id": "FPcUV-QbusI",
       "title": "??? covered by 鈴鳴つづり ホロライブ",
@@ -203,6 +257,24 @@
       "songType": "original",
       "source": "Holodex",
       "statisticsCheckedAt": "2026-12-27T19:14:58.067Z"
+    },
+    {
+      "id": "NThMtvUW-i4",
+      "title": "【MV】兎田ぺこら/宝鐘マリン/輪堂千速 「ただいま おかえり 帰れる場所」 | ガンダム×ホロライブコラボMV第1弾",
+      "artist": "Usada Pekora",
+      "artists": [
+        "Usada Pekora"
+      ],
+      "channelName": "hololive VTuber Group",
+      "channelId": "UCJFZiqLMntJufDCHc6bQixg",
+      "releaseDate": "2026-12-27T13:00:11.000Z",
+      "publishedAt": "2026-12-27T13:00:11.000Z",
+      "viewCount": 2030566,
+      "likeCount": 7980,
+      "duration": 137,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2026-12-31T16:34:01.054Z"
     },
     {
       "id": "nJm5yr_f5Qs",
