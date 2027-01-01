@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T16:33:56.210Z",
+  "generatedAt": "2027-01-01T18:21:59.956Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,68 @@
       "stream"
     ]
   },
-  "total": 6632,
-  "sourceTotal": 6879,
+  "total": 6635,
+  "sourceTotal": 6882,
   "sourceTotalByTopic": {
-    "Original_Song": 4166,
+    "Original_Song": 4169,
     "Music_Cover": 2713
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "PYGNjhzQ6bU",
+      "title": "わためのドドド☆パーリナイ (Instrumental)",
+      "artist": "Tsunomaki Watame",
+      "artists": [
+        "Tsunomaki Watame"
+      ],
+      "channelName": "Tsunomaki Watame",
+      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
+      "releaseDate": "2027-01-01T15:01:59.000Z",
+      "publishedAt": "2027-01-01T15:01:59.000Z",
+      "viewCount": 36,
+      "likeCount": 9,
+      "duration": 267,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2027-01-01T18:22:04.561Z"
+    },
+    {
+      "id": "WWPmYP6BlMY",
+      "title": "わためのドドド☆パーリナイ",
+      "artist": "Tsunomaki Watame",
+      "artists": [
+        "Tsunomaki Watame"
+      ],
+      "channelName": "Tsunomaki Watame",
+      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
+      "releaseDate": "2027-01-01T15:01:57.000Z",
+      "publishedAt": "2027-01-01T15:01:57.000Z",
+      "viewCount": 283,
+      "likeCount": 56,
+      "duration": 266,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2027-01-01T18:22:04.561Z"
+    },
+    {
+      "id": "q8D8CRtB38s",
+      "title": "わためのドドド☆パーリナイ/角巻わため【original】",
+      "artist": "Tsunomaki Watame",
+      "artists": [
+        "Tsunomaki Watame"
+      ],
+      "channelName": "Tsunomaki Watame",
+      "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
+      "releaseDate": "2027-01-01T12:30:07.000Z",
+      "publishedAt": "2027-01-01T12:30:07.000Z",
+      "viewCount": 103161,
+      "likeCount": 9719,
+      "duration": 269,
+      "songType": "original",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2027-01-01T18:22:04.561Z"
+    },
     {
       "id": "htlMTH3y5WU",
       "title": "鬼獣乱舞",
