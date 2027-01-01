@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T18:21:59.956Z",
+  "generatedAt": "2027-01-01T23:53:59.196Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,11 +14,11 @@
       "stream"
     ]
   },
-  "total": 6635,
-  "sourceTotal": 6882,
+  "total": 6636,
+  "sourceTotal": 6883,
   "sourceTotalByTopic": {
     "Original_Song": 4169,
-    "Music_Cover": 2713
+    "Music_Cover": 2714
   },
   "pagesFetched": 132,
   "songs": [
@@ -129,6 +129,24 @@
       "songType": "original",
       "source": "Holodex",
       "statisticsCheckedAt": "2026-12-31T16:34:01.054Z"
+    },
+    {
+      "id": "-rfn3lRW4VE",
+      "title": "【26 vtubers】 Fairy's Blessing - Reverse 1999 - concert cover ft. @XiulanLong",
+      "artist": "Obake PAM",
+      "artists": [
+        "Obake PAM"
+      ],
+      "channelName": "Obake PAM",
+      "channelId": "UCZIFph1bYyGxmFkkNNLAKdA",
+      "releaseDate": "2026-12-31T00:00:19.000Z",
+      "publishedAt": "2026-12-31T00:00:19.000Z",
+      "viewCount": 710,
+      "likeCount": 58,
+      "duration": 213,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2027-01-01T23:54:03.609Z"
     },
     {
       "id": "FPcUV-QbusI",
