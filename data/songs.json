@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T23:53:59.196Z",
+  "generatedAt": "2027-01-02T03:45:48.005Z",
   "lastFullReconciledAt": "2026-10-16T09:20:43.877Z",
   "lastMode": "incremental",
   "source": "Holodex API v2",
@@ -14,14 +14,32 @@
       "stream"
     ]
   },
-  "total": 6636,
-  "sourceTotal": 6883,
+  "total": 6637,
+  "sourceTotal": 6884,
   "sourceTotalByTopic": {
     "Original_Song": 4169,
-    "Music_Cover": 2714
+    "Music_Cover": 2715
   },
   "pagesFetched": 132,
   "songs": [
+    {
+      "id": "Z3e5GOf1Rhc",
+      "title": "【18 vtubers】 Snow Halation but it's emo - concert cover - Welcome to the Black Parade mashup",
+      "artist": "Obake PAM",
+      "artists": [
+        "Obake PAM"
+      ],
+      "channelName": "Obake PAM",
+      "channelId": "UCZIFph1bYyGxmFkkNNLAKdA",
+      "releaseDate": "2027-01-02T00:00:23.000Z",
+      "publishedAt": "2027-01-02T00:00:23.000Z",
+      "viewCount": 300,
+      "likeCount": 50,
+      "duration": 309,
+      "songType": "cover",
+      "source": "Holodex",
+      "statisticsCheckedAt": "2027-01-02T03:45:51.936Z"
+    },
     {
       "id": "PYGNjhzQ6bU",
       "title": "わためのドドド☆パーリナイ (Instrumental)",
